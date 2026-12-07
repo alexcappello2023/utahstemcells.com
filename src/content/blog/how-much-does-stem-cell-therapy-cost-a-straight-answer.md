@@ -4,6 +4,7 @@ metaTitle: "How Much Does Stem Cell Therapy Cost? | Utah Stem Cells"
 description: "How much does stem cell therapy cost? At Utah Stem Cells the first treatment is $6,000 and each one after is $2,200. Here is how it works. Book a consultation."
 pubDate: "2026-12-15"
 author: "Dr. William Cimikoski"
+hero: "/blog-images/how-much-does-stem-cell-therapy-cost-a-straight-answer-hero.webp"
 draft: true
 review: true
 relatedTreatments:
