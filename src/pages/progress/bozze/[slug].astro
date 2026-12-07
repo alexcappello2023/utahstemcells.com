@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import BlogArticle from '../../../components/BlogArticle.astro';
+
+// Bozze per il cliente. Servono ENTRAMBI i marcatori: draft:true (fuori dal sito
+// pubblico) e review:true (messa in revisione di proposito). Le pagine nascoste
+// per privacy hanno solo draft:true e NON compaiono qui.
+export async function getStaticPaths() {
+	const items = await getCollection('blog', ({ data }) => data.draft && data.review);
+	return items.map((item) => ({ params: { slug: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+---
+
+<BlogArticle item={item} preview={true} />

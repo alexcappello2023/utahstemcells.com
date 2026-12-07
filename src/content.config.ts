@@ -86,6 +86,9 @@ const blog = defineCollection({
 		pubDate: z.coerce.date(),
 		author: z.string().default('Dr. William Cimikoski'),
 		hero: z.string().optional(),
+		// In revisione dal cliente: con draft:true appare in /progress/bozze/ (protetta
+		// da password), NON sul sito pubblico. draft:true da solo = nascosto ovunque.
+		review: z.boolean().default(false),
 		relatedTreatments: z.array(reference('treatments')).default([]),
 		relatedConditions: z.array(reference('conditions')).default([]),
 	}),

@@ -6,10 +6,11 @@ import RelatedGrid from './RelatedGrid.astro';
 import CtaBand from './CtaBand.astro';
 import { SITE } from '../consts';
 
-const { item } = Astro.props;
+const { item, preview = false } = Astro.props;
 const { data } = item;
 const { Content } = await render(item);
-const path = `/${item.id}/`;
+// In anteprima l'URL e quello protetto, non quello pubblico che ancora non esiste.
+const path = preview ? `/progress/bozze/${item.id}/` : `/${item.id}/`;
 
 const dateStr = data.pubDate.toLocaleDateString('en-US', {
 	year: 'numeric',
@@ -103,7 +104,15 @@ const schema = {
 	description={data.description}
 	canonicalPath={path}
 	type="article"
+	noindex={preview}
 >
+	{
+		preview && (
+			<div class="review-banner" role="note">
+				<strong>Draft for your review.</strong> This article is not published yet and does not appear on the public website.
+			</div>
+		)
+	}
 	<article>
 		<header class="page-hero">
 			<div class="container container-narrow">
@@ -156,9 +165,9 @@ const schema = {
 	/>
 
 	<CtaBand />
-	<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+	{!preview && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 	{
-		faqs.length > 0 && (
+		!preview && faqs.length > 0 && (
 			<script
 				type="application/ld+json"
 				set:html={JSON.stringify({
@@ -176,6 +185,14 @@ const schema = {
 </BaseLayout>
 
 <style>
+	.review-banner {
+		background: var(--brand-50);
+		border-bottom: 1px solid var(--brand-200);
+		color: var(--color-primary-dark);
+		text-align: center;
+		padding: var(--space-3) var(--space-4);
+		font-size: var(--text-sm);
+	}
 	.post-meta {
 		color: var(--color-text-muted);
 		font-size: var(--text-sm);

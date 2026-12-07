@@ -15,6 +15,11 @@ const fmt = new Intl.DateTimeFormat('en-US', {
 	timeZone: 'UTC',
 });
 
+// Bozze di articoli in attesa di revisione del cliente (draft + review).
+const toReview = (await getCollection('blog', ({ data }) => data.draft && data.review)).sort(
+	(a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf()
+);
+
 // "Ultimo aggiornamento" = la data più recente fra i report.
 const updatedAt = months
 	.map((m) => m.data.updated ?? m.data.month)
@@ -54,6 +59,24 @@ const lists = [
 
 	<section class="section">
 		<div class="container container-narrow">
+			{
+				toReview.length > 0 && (
+					<aside class="pw-review">
+						<h2>
+							{toReview.length === 1 ? '1 article' : `${toReview.length} articles`} waiting for your review
+						</h2>
+						<p>Written, not yet published. Nothing appears on the public website until you approve it.</p>
+						<ul>
+							{toReview.map((d) => (
+								<li>
+									<a href={`/progress/bozze/${d.id}/`}>{d.data.title}</a>
+								</li>
+							))}
+						</ul>
+					</aside>
+				)
+			}
+
 			{
 				months.length === 0 && (
 					<p class="pw-empty">The first monthly report will appear here shortly.</p>
@@ -143,6 +166,28 @@ const lists = [
 	}
 	.pw-empty {
 		color: var(--color-text-muted);
+	}
+	.pw-review {
+		border: 1px solid var(--brand-200);
+		background: var(--brand-50);
+		border-radius: var(--radius);
+		padding: var(--space-6);
+		margin-bottom: var(--space-8);
+	}
+	.pw-review h2 {
+		font-size: var(--text-xl);
+		margin: 0 0 var(--space-2);
+	}
+	.pw-review p {
+		margin: 0 0 var(--space-3);
+		color: var(--color-text-muted);
+	}
+	.pw-review ul {
+		margin: 0;
+		padding-left: var(--space-6);
+	}
+	.pw-review a {
+		font-weight: 600;
 	}
 
 	/* --- month card --- */
