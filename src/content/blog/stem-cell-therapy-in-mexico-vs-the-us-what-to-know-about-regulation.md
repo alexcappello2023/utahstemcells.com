@@ -4,6 +4,7 @@ metaTitle: "Stem Cell Therapy in Mexico vs the US: Regulation | Utah Stem Cells"
 description: "Thinking about stem cell therapy in Mexico or the US? Here is how regulation differs, what it does and does not tell you, and the questions to ask any clinic."
 pubDate: "2027-01-08"
 author: "Dr. William Cimikoski"
+hero: "/blog-images/stem-cell-therapy-in-mexico-vs-the-us-what-to-know-about-regulation-hero.webp"
 draft: true
 review: true
 relatedTreatments:
