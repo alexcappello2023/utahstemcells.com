@@ -4,6 +4,7 @@ metaTitle: "Herniated and Degenerated Discs: Stem Cell Therapy | Utah Stem Cells
 description: "Herniated and degenerated discs are different problems. See what stem cell therapy can and cannot address, who may be a candidate, and when to see a doctor."
 pubDate: "2026-12-22"
 author: "Dr. William Cimikoski"
+hero: "/blog-images/herniated-and-degenerated-discs-where-stem-cell-therapy-fits-hero.webp"
 draft: true
 review: true
 relatedTreatments:
