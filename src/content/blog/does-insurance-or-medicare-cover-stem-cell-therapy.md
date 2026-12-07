@@ -4,6 +4,7 @@ metaTitle: "Does Insurance or Medicare Cover Stem Cell Therapy? | Utah Stem Cell
 description: "Does insurance or Medicare cover stem cell therapy? See why coverage is limited, how Medicare treats it, and how to get a clear answer in writing."
 pubDate: "2027-01-01"
 author: "Dr. William Cimikoski"
+hero: "/blog-images/does-insurance-or-medicare-cover-stem-cell-therapy-hero.webp"
 draft: true
 review: true
 relatedTreatments:
