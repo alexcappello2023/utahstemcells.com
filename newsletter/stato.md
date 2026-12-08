@@ -892,3 +892,12 @@ email 12 alla lista grande, 14/12): resta il conflitto con la nuova sequenza, da
 **La lista si consuma**: le disiscrizioni sono permanenti (Brevo blocca il contatto, non si può più scrivere).
 Dal 9/10 a oggi: contatti 4.533 → 4.649 (+116), disiscritti 967 → 1.187 (+220), raggiungibili **3.566 → 3.462**.
 Invio del 7/12 (dopo 5 settimane di pausa): 80 disiscrizioni contro 14-27 degli altri.
+
+## Regola: niente in programmazione finché il cliente non approva (9 dicembre 2026)
+
+Alex: *finché il cliente non approva non si programma nulla; se c'è qualcosa in programmazione, va tolto.*
+Tolta la campagna **39** (staminali, email 12 alla lista grande, 14/12): Brevo **non permette di riportare a bozza una
+campagna programmata** (`400 draft is an invalid status for scheduled campaign`), quindi è stata **sospesa**
+(irreversibile). Nessuna perdita: la **72** è la copia identica (oggetto e HTML confrontati), in bozza.
+Stato: **nessuna campagna programmata o in invio**; la sequenza nuova 67-72 è tutta in bozza, senza data.
+Per annullare una programmazione senza sospenderla serve il pannello Brevo (*Unschedule*), non l'API.
