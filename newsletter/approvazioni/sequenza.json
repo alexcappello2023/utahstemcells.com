@@ -8,7 +8,7 @@
       "ordine": 0,
       "oggetto": "TEST — approval flow",
       "audience": "Internal test list only (one address)",
-      "campaignId": 0,
+      "campaignId": 66,
       "scheduledAt": "2026-12-09T17:00:00.000Z",
       "anteprima": "prova.html"
     }
