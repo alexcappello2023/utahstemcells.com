@@ -1,0 +1,44 @@
+[
+  {
+    "n": 7,
+    "pos": 1,
+    "subject": "YOU SHOULD NOT HAVE TO CALL TO FIND OUT THE PRICE",
+    "slug": "07-should-not-have-to-call",
+    "campaignId": 67
+  },
+  {
+    "n": 8,
+    "pos": 2,
+    "subject": "THE PRICE IS THE EASY PART",
+    "slug": "08-price-is-the-easy-part",
+    "campaignId": 68
+  },
+  {
+    "n": 9,
+    "pos": 3,
+    "subject": "KNEE TODAY. SHOULDER IN THREE YEARS. STILL $2,200.",
+    "slug": "09-still-2200",
+    "campaignId": 69
+  },
+  {
+    "n": 10,
+    "pos": 4,
+    "subject": "WHERE THE CELLS ACTUALLY COME FROM",
+    "slug": "10-where-the-cells-come-from",
+    "campaignId": 70
+  },
+  {
+    "n": 11,
+    "pos": 5,
+    "subject": "WHAT THE FIRST TREATMENT ACTUALLY INCLUDES",
+    "slug": "11-what-the-first-includes",
+    "campaignId": 71
+  },
+  {
+    "n": 12,
+    "pos": 6,
+    "subject": "ASK US ANYTHING ABOUT THE PRICE",
+    "slug": "12-ask-us-anything",
+    "campaignId": 72
+  }
+]

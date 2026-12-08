@@ -846,3 +846,37 @@ Resta nel repo, **non usato**: `newsletter/approvazioni/` (generatore pagina) e 
 
 **Traccia dell'approvazione**: la prova è un messaggio WhatsApp. Quando Alex dice "il cliente ha approvato X",
 annotare qui data, cosa e chi (una riga) prima di programmare.
+
+---
+
+# Sequenza staminali "tutta la lista" — in bozza (8 dicembre 2026)
+
+Richiesta di Alex: riprendere le email staminali già scritte e mai inviate, a tutta la lista.
+
+**Chiarimento sul "8"**: erano **8 campagne** sospese da Brevo nello stop di novembre (W07–W12, B07, B10),
+cioè **6 email diverse**, la 07 e la 10 in doppia versione (lista calda e lista grande). La 12 è inoltre
+in coda per il 14/12 sul solo flusso grande (id 39). Le email 01–06 erano già partite alla lista calda; la
+grande ha ricevuto solo la 01 e la 03.
+
+Ricreate come **una campagna per email, a tutta la lista**: liste 2, 3, 4, 6, 7, 8, 11, 12, 13 (Brevo
+deduplica e salta i disiscritti; esclusa la 14, Test interni). **3.415 destinatari per invio.**
+Script: `newsletter/nov26/create-whole-list.mjs` (idempotente, id nel manifest `sequenza-tutta-lista.json`).
+Tutte **bozze senza data**, verificate: stato, liste, immagine e cifre ($6.000 / $2.200).
+
+| Pos. | Email | Campagna |
+|---:|---|---:|
+| 1/6 | 07 — YOU SHOULD NOT HAVE TO CALL TO FIND OUT THE PRICE | 67 |
+| 2/6 | 08 — THE PRICE IS THE EASY PART | 68 |
+| 3/6 | 09 — KNEE TODAY. SHOULDER IN THREE YEARS. STILL $2,200. | 69 |
+| 4/6 | 10 — WHERE THE CELLS ACTUALLY COME FROM | 70 |
+| 5/6 | 11 — WHAT THE FIRST TREATMENT ACTUALLY INCLUDES | 71 |
+| 6/6 | 12 — ASK US ANYTHING ABOUT THE PRICE | 72 |
+
+## Calendario proposto (NON applicato: serve l'ok del cliente su WhatsApp e il via di Alex)
+
+Martedì 10:00 Utah, settimanale, saltando il 29/12: **15/12, 22/12, 5/1, 12/1, 19/1, 26/1**.
+Crediti: 16.658 fino al 4/1 → le due uscite di dicembre ne usano 6.830. Da gennaio il ciclo riparte.
+
+**Conflitto da risolvere al momento di programmare**: la campagna **39** (email 12, lista grande, 14/12)
+è ancora `queued`. Lasciarla significherebbe mandare la 12 alla lista grande **due volte** (14/12 e 26/1).
+Va sospesa (irreversibile: da `suspended` non si torna a bozza), ma solo dopo il via di Alex.
