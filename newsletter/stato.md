@@ -829,3 +829,20 @@ Le Galleri 04 e staminali W07, sospese il 9/11, vanno ricreate.
   Campagne 56 e 57 sono nate **senza l'esclusione** delle liste calde (i blocchi ne sono già privi).
 - `DELETE` di una campagna: **204 su una bozza, 403 su una sospesa** (la 46 resta lì).
 - `exclusionListIds` si mette solo in `recipients` alla creazione/aggiornamento della campagna.
+
+---
+
+# Approvazione del cliente: via WhatsApp, niente pulsanti (8 dicembre 2026)
+
+**Decisione di Alex**: il flusso "pagina con pulsante Approva → Make → Brevo" è **abbandonato**. Il cliente
+legge i contenuti e risponde su WhatsApp ("ok, procedi"; dal telefono, veloce). Alex poi dice a Claude di
+mettere in programmazione, e Claude programma direttamente su Brevo con la chiave locale. Il rischio che si
+voleva evitare: costruire un sistema che il cliente non avrebbe mai usato.
+
+Rimosso: scenario Make (da spegnere/cancellare dall'account, a cura di Alex), secret `APPROVAL_TOKEN` e
+`APPROVAL_WEBHOOK_URL`, campagna di prova id 66, `MAKE.md`.
+Resta nel repo, **non usato**: `newsletter/approvazioni/` (generatore pagina) e il workflow manuale
+`pagina-approvazioni.yml`. Se serve un lettore per il cliente, la pagina funziona già **in sola lettura**.
+
+**Traccia dell'approvazione**: la prova è un messaggio WhatsApp. Quando Alex dice "il cliente ha approvato X",
+annotare qui data, cosa e chi (una riga) prima di programmare.
