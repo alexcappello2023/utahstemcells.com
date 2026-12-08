@@ -1,0 +1,44 @@
+name: Pagina approvazioni newsletter (FTP)
+
+# Pubblica SOLO /public_html/progress/newsletter/ (area cliente, protetta da password).
+# Manuale di proposito: un push non deve mai ripubblicare la pagina da solo.
+# Il webhook di Make e il token arrivano dai GitHub Secrets e NON finiscono nel repo, che e' pubblico.
+# Senza i due secret la pagina si genera in sola lettura (pulsanti spenti).
+# Ha un file di stato FTP proprio, cosi' il deploy del sito non la cancella.
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: pagina-approvazioni
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il progetto
+        uses: actions/checkout@v4
+
+      - name: Configura Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Genera la pagina
+        env:
+          APPROVAL_WEBHOOK_URL: ${{ secrets.APPROVAL_WEBHOOK_URL }}
+          APPROVAL_TOKEN: ${{ secrets.APPROVAL_TOKEN }}
+        run: node newsletter/approvazioni/build.mjs
+
+      - name: Deploy via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./newsletter/approvazioni/out/
+          server-dir: /public_html/progress/newsletter/
+          state-name: .ftp-deploy-sync-state-approvazioni.json
+          timeout: 60000

@@ -1,0 +1,16 @@
+{
+  "titolo": "Stem cell email sequence",
+  "intro": "Each email below is shown exactly as recipients will see it. Read it, then approve it or ask for changes. Approving schedules the email to be sent on the date shown.",
+  "emails": [
+    {
+      "id": "prova",
+      "test": true,
+      "ordine": 0,
+      "oggetto": "TEST — approval flow",
+      "audience": "Internal test list only (one address)",
+      "campaignId": 0,
+      "scheduledAt": "2026-12-09T17:00:00.000Z",
+      "anteprima": "prova.html"
+    }
+  ]
+}
