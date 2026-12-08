@@ -880,3 +880,15 @@ Crediti: 16.658 fino al 4/1 → le due uscite di dicembre ne usano 6.830. Da gen
 **Conflitto da risolvere al momento di programmare**: la campagna **39** (email 12, lista grande, 14/12)
 è ancora `queued`. Lasciarla significherebbe mandare la 12 alla lista grande **due volte** (14/12 e 26/1).
 Va sospesa (irreversibile: da `suspended` non si torna a bozza), ma solo dopo il via di Alex.
+
+## Spazio esclusivo alle staminali (9 dicembre 2026)
+
+Decisione di Alex: da ora si lavora solo sulle staminali. Verificato su Brevo: **nessuna campagna non-staminali è
+programmata** (Galleri: 4 inviate, l'ultima il 7/12, e 4 sospese; wellness: 19 bozze senza data; resto: 1 sospesa,
+2 bozze "NON USARE"). Le **19 bozze wellness** sono state rinominate con prefisso `[IN PAUSA]` (reversibile: basta
+toglierlo) per evitare che qualcuno le programmi dal pannello. L'unica campagna in coda è la **39** (staminali,
+email 12 alla lista grande, 14/12): resta il conflitto con la nuova sequenza, da risolvere al momento di programmare.
+
+**La lista si consuma**: le disiscrizioni sono permanenti (Brevo blocca il contatto, non si può più scrivere).
+Dal 9/10 a oggi: contatti 4.533 → 4.649 (+116), disiscritti 967 → 1.187 (+220), raggiungibili **3.566 → 3.462**.
+Invio del 7/12 (dopo 5 settimane di pausa): 80 disiscrizioni contro 14-27 degli altri.
