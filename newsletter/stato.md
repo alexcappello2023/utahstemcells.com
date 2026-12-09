@@ -945,3 +945,13 @@ percentuali. Tocca 14 punti: pagina articolazioni (2), 7 articoli del blog (13 f
 /progress/. In attesa di conferma scritta del cliente (il 10% è fisso? va scritto sul sito?) e del "procedi" di Alex.
 Finché non si decide, **sito** ("una zona diversa riparte da $6.000, offerte in consulenza") ed **email** ($5.400)
 non si contraddicono ma non coincidono.
+
+## Sequenza programmata (9 dicembre 2026)
+
+**Via di Alex**: "Inizia a programmare già tutte le mail." Programmate le campagne 68-72, sempre alle 10:00 di Utah,
+a tutta la lista (liste 2,3,4,6,7,8,11,12,13). Calendario (saltata la settimana di Natale/Capodanno):
+1/6 id67 mer 9/12 · 2/6 id68 mar 15/12 · 3/6 id69 mar 22/12 · 4/6 id70 mar 5/1 · 5/6 id71 mar 12/1 · 6/6 id72 mar 19/1.
+**Rischio**: il piano Brevo scade il 4/1/2027 (16.657 crediti, circa 3.415 per invio). Le prime tre ci stanno; 70, 71, 72
+partono dopo la scadenza e vanno solo se il piano si rinnova (a novembre la disdetta ha sospeso le campagne, e una
+sospesa non si riattiva: andrebbe ricreata con `create-whole-list.mjs`). Da controllare prima del 4/1.
+**Da fare**: guardare le disiscrizioni dopo la prima email prima di lasciar partire la seconda.
