@@ -901,3 +901,32 @@ campagna programmata** (`400 draft is an invalid status for scheduled campaign`)
 (irreversibile). Nessuna perdita: la **72** è la copia identica (oggetto e HTML confrontati), in bozza.
 Stato: **nessuna campagna programmata o in invio**; la sequenza nuova 67-72 è tutta in bozza, senza data.
 Per annullare una programmazione senza sospenderla serve il pannello Brevo (*Unschedule*), non l'API.
+
+---
+
+# Regola B e email riscritte (9 dicembre 2026)
+
+**Approvazione registrata**: il 9/12 la cliente, sentita da Alex, ha scelto la **regola B** e ha dato l'ok alle bozze
+staminali. Alex ha chiesto di rivedere sito ed email di conseguenza e di mandare la prima email oggi, **dopo un test
+a alex.cappello@gmail.com**.
+
+**Regola B**: 1° trattamento di una zona $6.000; ogni trattamento successivo **sulla stessa zona** $2.200; una zona
+nuova riparte con il proprio primo trattamento a **$6.000 meno il 10% ($5.400)**, poi $2.200 su quella zona.
+Esempio del cliente: ginocchio 6.000, poi 2.200; gomito 5.400, poi 2.200.
+
+**Le bozze approvate dicevano il contrario** ("qualsiasi zona", in testo e riquadro prezzi di tutte e sei). Riscritte:
+testi di 07, 09 (nuovo oggetto: *A NEW AREA STARTS AT $5,400*), 11 (oggetto ora *WHAT THE TREATMENT ACTUALLY INVOLVES*),
+12; nuovo riquadro prezzi in tutte e sei; ricreate le grafiche 07, 09, 11; campagne **67-72** aggiornate (bozze).
+Quindi **il cliente ha approvato una versione diversa da quella che partirà**: le anteprime corrette sono in
+`newsletter/nov26/anteprime-cliente/`.
+
+**Sito**: già corretto la mattina del 9/12 da un'altra sessione (commit e1e88e5: pagina articolazioni, 6 articoli,
+blog automatico, STATO, /progress/). Dice "una zona diversa riparte da $6.000, le offerte si spiegano in
+consulenza": **non nomina il −10%**. Le email lo dicono, quindi sito ed email non coincidono: decisione aperta.
+
+**Verificato e non verificato**: nelle 6 email non c'è più "qualsiasi zona" né promesse di scadenza (controllo sul
+testo dell'HTML in Brevo). **Non verificato** che ci siano altri articoli del blog con la formulazione vecchia: il mio
+controllo (`timeout` inesistente su questo Mac) non è mai partito; l'altra sessione dichiara di averne corretti 6.
+Il tab **Nov26 Staminali** del Google Sheet contiene ancora i testi vecchi (non aggiornato).
+
+**Test**: inviato a alex.cappello@gmail.com il test della campagna **67** (email 1/6). Nessuna campagna programmata.
