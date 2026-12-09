@@ -213,13 +213,14 @@ const creatives = {
     sub: 'If a clinic will not publish what a treatment costs, there is usually a reason, and it is rarely in your favour.',
     block: `<div class="duo" style="max-width:700px">
       <div><div class="v">$6,000</div><div class="c">First treatment</div></div>
-      <div><div class="v">$2,200</div><div class="c">Every one after</div></div>
-    </div>`,
+      <div><div class="v">$2,200</div><div class="c">Each further treatment,<br>same area</div></div>
+    </div>
+    <div class="note" style="margin-top:14px;font-size:17px;max-width:800px">A new area starts with its own first treatment: <b>$5,400</b> ($6,000 less 10%), then $2,200.</div>`,
     label: 'Read the price list',
-    width: 860, top: 118,
-    extra: `h1{font-size:54px}.sub{margin-top:16px}.rule{margin:22px 0 20px}
-      .duo{max-width:800px;gap:24px}.duo>div{padding:30px 24px}
-      .duo .v{font-size:64px}.duo .c{margin-top:13px;font-size:14px}.cta{margin-top:32px}`,
+    width: 860, top: 96,
+    extra: `h1{font-size:52px}.sub{margin-top:14px;font-size:20px}.rule{margin:18px 0 16px}
+      .duo{max-width:800px;gap:24px}.duo>div{padding:22px 24px}
+      .duo .v{font-size:56px}.duo .c{margin-top:10px;font-size:14px}.cta{margin-top:22px;padding:17px 38px}`,
   }),
 
   '08': clinic({
@@ -235,15 +236,15 @@ const creatives = {
 
   '09': photo({
     bg: '09-bg.png', pos: '74% 50%',
-    head: 'Knee today.<br>Shoulder in three years.', accent: 'Still $2,200.',
-    sub: 'The price does not run out, and there is nothing to renew.',
-    block: `<ul class="nos">
-      <li>${cross}<span>No expiry date</span></li>
-      <li>${cross}<span>No renewal to remember</span></li>
-      <li>${cross}<span>No window you have to act within</span></li>
-    </ul>`,
-    label: 'See how it works over time',
-    extra: `h1{font-size:50px}`,
+    head: 'A new area', accent: 'starts at $5,400.',
+    sub: 'An elbow after a knee is a first treatment for that area. After that, it is $2,200 as well.',
+    block: `<div class="figs">
+      <div class="fig"><span class="l">New area, first treatment</span><span class="v">$5,400</span></div>
+      <div class="fig alt"><span class="l">Each further treatment, same area</span><span class="v">$2,200</span></div>
+    </div>
+    <p style="margin-top:12px;font-size:15px;color:var(--dim)">$5,400 is $6,000 less 10%.</p>`,
+    label: 'See how pricing works by area',
+    extra: `h1{font-size:54px}.fig .l{font-size:14px}.fig .v{font-size:36px}`,
   }),
 
   '10': typo({
@@ -260,16 +261,16 @@ const creatives = {
   }),
 
   '11': clinic({
-    head: 'What the first', accent: 'treatment includes.',
+    head: 'What the treatment', accent: 'actually involves.',
     block: `<ul class="steps">
       <li><span class="num">1</span><span class="txt">A physician evaluation with Dr. Cimikoski, and an honest answer on whether you are a candidate.</span></li>
       <li><span class="num">2</span><span class="txt">Preparation of the regenerative components &mdash; your own PRP, and donated cord and amniotic stem cells where appropriate.</span></li>
       <li><span class="num">3</span><span class="txt">The procedure itself, performed in-office by the physician.</span></li>
       <li><span class="num">4</span><span class="txt">Follow-up afterwards, at the same clinic, with the same physician.</span></li>
     </ul>
-    <div class="note" style="margin-top:18px;font-size:18px">Every treatment after the first is <b>$2,200</b>, for any area.</div>`,
+    <div class="note" style="margin-top:16px;font-size:17px">Further treatments in the same area are <b>$2,200</b>. A new area starts at <b>$5,400</b> ($6,000 less 10%).</div>`,
     label: 'See the steps',
-    extra: `.logo{margin-bottom:28px}h1{font-size:54px}.rule{margin:22px 0 20px}.cta{margin-top:20px;padding:17px 38px}`,
+    extra: `.logo{margin-bottom:26px}h1{font-size:52px}.rule{margin:20px 0 18px}.steps li{margin-bottom:11px}.cta{margin-top:18px;padding:16px 36px}`,
   }),
 
   '12': photo({

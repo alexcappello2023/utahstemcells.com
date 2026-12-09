@@ -25,7 +25,7 @@ const C = {
 const CTAS = [
   'See the full pricing', 'Read how it works', 'See what it means for you',
   'Read the pricing', 'See the pricing', 'See how it applies',
-  'Read the price list', 'Book a consultation', 'See how it works over time',
+  'Read the price list', 'Book a consultation', 'See how pricing works by area',
   'Read what it involves', 'See the steps', 'Book a consultation',
 ];
 
@@ -52,11 +52,13 @@ const button = (label, href) => `
 const keyPoints = () => `
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:${C.boxBg};border:1px solid ${C.border};border-radius:8px;">
                 <tr><td style="padding:20px 24px;font-family:Arial,Helvetica,sans-serif;">
-                  <p style="margin:0 0 4px;font-size:13px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase;color:${C.navy};">Your first treatment</p>
+                  <p style="margin:0 0 4px;font-size:13px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase;color:${C.navy};">First treatment</p>
                   <p style="margin:0 0 16px;font-size:30px;font-weight:bold;line-height:1;color:${C.navy};">$6,000</p>
-                  <p style="margin:0 0 4px;font-size:13px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase;color:${C.blue};">Every treatment after</p>
-                  <p style="margin:0 0 6px;font-size:30px;font-weight:bold;line-height:1;color:${C.blue};">$2,200</p>
-                  <p style="margin:0;font-size:14px;line-height:1.5;color:${C.text};">For the same area or a different area of the body. No expiry.</p>
+                  <p style="margin:0 0 4px;font-size:13px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase;color:${C.blue};">Each further treatment, same area</p>
+                  <p style="margin:0 0 16px;font-size:30px;font-weight:bold;line-height:1;color:${C.blue};">$2,200</p>
+                  <p style="margin:0 0 4px;font-size:13px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase;color:${C.navy};">A new area: its first treatment</p>
+                  <p style="margin:0 0 6px;font-size:30px;font-weight:bold;line-height:1;color:${C.navy};">$5,400</p>
+                  <p style="margin:0;font-size:14px;line-height:1.5;color:${C.text};">$6,000 less 10%. After that, $2,200 on that area.</p>
                 </td></tr>
               </table>`;
 

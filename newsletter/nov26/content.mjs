@@ -1,3 +1,6 @@
+// ATTENZIONE (9/12/2026): il cliente ha confermato la regola B: $2.200 SOLO sulla stessa zona; una zona nuova
+// riparte con il proprio primo trattamento a $6.000 meno il 10% ($5.400). Le email 01-06 sono gia' partite con la
+// vecchia formulazione "qualsiasi zona" e NON vanno toccate. Le email 07-12 sono state riscritte per la regola B.
 // Piano editoriale DEM nov26 — staminali, leva sul prezzo.
 // Cifre ammesse (STATO.md regola 1): 6.000 USD primo trattamento, 2.200 USD ogni successivo,
 // stessa zona o zona diversa. Nessun confronto con concorrenti o chirurgia.
@@ -136,17 +139,19 @@ Avoid: anyone limping, grimacing, holding a joint in pain.`,
     oggetto: 'YOU SHOULD NOT HAVE TO CALL TO FIND OUT THE PRICE',
     body: `If a clinic will not publish what a treatment costs, there is usually a reason, and it is rarely in your favor.
 
-Our first treatment is $6,000. Every treatment after is $2,200, for any area of the body. Those figures are on our website, where anyone can read them without speaking to us.
+Ours is on our website, where anyone can read it without speaking to us.
+
+Your first stem cell treatment is $6,000. Each further treatment in the same area is $2,200.
+
+If you later want a different area treated, an elbow after a knee for example, that area begins with its own first treatment. It is $6,000 less 10%, so $5,400, and from then on each further treatment in that area is $2,200.
 
 The usual argument is that every patient is different, so a price cannot be published. Patients are different. Whether you are a good candidate is genuinely individual, and the physician decides it at an evaluation. But that is a clinical question, not a pricing one. The cost of the procedure does not change because of who is asking.
 
 Keeping the two separate means you can work out whether this is even worth a conversation, on your own, before you have one.
 
 ${close('Read the price list for yourself.')}`,
-    creative: `Landscape 3:2. Navy canvas, typographic and quiet.
-Large question mark struck through, or a simple phone icon struck through — one single visual idea, nothing busy.
+    creative: `Landscape 3:2. Navy canvas, typographic and quiet. Two figure cards: "FIRST TREATMENT $6,000" and "EACH FURTHER TREATMENT, SAME AREA $2,200", plus a note: a new area starts with its own first treatment at $5,400 ($6,000 less 10%), then $2,200.
 Headline: YOU SHOULD NOT HAVE TO CALL / TO FIND OUT THE PRICE.
-Subline: $6,000 first treatment. $2,200 every one after.
 CTA button: READ THE PRICE LIST.
 Avoid: naming or alluding to specific competitors.`,
   },
@@ -169,21 +174,25 @@ Note: any physician shown must be the real Dr. William Cimikoski.
 Avoid: stock doctors, stethoscopes, generic clinical imagery.`,
   },
   {
-    oggetto: 'KNEE TODAY. SHOULDER IN THREE YEARS. STILL $2,200.',
-    body: `Time is the part of this that people underestimate.
+    oggetto: 'A NEW AREA STARTS AT $5,400',
+    body: `The question most people ask second is this one.
 
-The $2,200 does not run out. There is no window within which you have to come back to keep it, and no renewal to remember. Whether the next treatment is in six months or six years, and whether it is for the same area or a different one, the figure is the same.
+Your first stem cell treatment is $6,000, for the area we treat. Each further treatment in that same area is $2,200.
 
-That is deliberate. A price that expires creates pressure to be treated on the clinic's timetable rather than when your body and your physician agree it makes sense. We did not want to build that pressure into the arrangement.
+What happens if a different area needs attention later? An elbow after a knee, say.
 
-So there is nothing to act on today unless you want there to be. The treatment is there when it is clinically appropriate, at a cost you already know.
+That area has not been treated yet, so it begins with its own first treatment: $6,000 less 10%, which is $5,400. From then on, each further treatment in that area is $2,200 as well.
 
-${close('See how the pricing works over time.')}`,
-    creative: `Landscape 3:2. Navy panel left, photograph right: couple 55-65 outdoors in warm light, walking, unhurried.
-Headline: KNEE TODAY. SHOULDER IN THREE YEARS. / STILL $2,200.
-Subline: No expiry. No renewal. No window to act within.
-CTA button: SEE HOW IT WORKS OVER TIME.
-Avoid: countdown timers, calendars, urgency cues of any kind.`,
+So the arithmetic is the same each time you add an area: one first treatment, then $2,200 for each repeat on it. The first treatment on a new area is simply a little lower than the one before it.
+
+None of this tells you whether a particular area should be treated. That is the physician's decision after an evaluation, and it comes before any price.
+
+${close('See how the pricing works, area by area.')}`,
+    creative: `Landscape 3:2. Navy panel left, photograph right: couple 55-65 at a scenic overlook in Utah.
+Headline: A NEW AREA / STARTS AT $5,400.
+Two figure cards: "NEW AREA, FIRST TREATMENT $5,400" and "EACH FURTHER TREATMENT, SAME AREA $2,200"; small note "$5,400 is $6,000 less 10%".
+CTA button: SEE HOW PRICING WORKS BY AREA.
+Avoid: countdown timers, expiry claims, urgency cues of any kind.`,
   },
   {
     oggetto: 'WHERE THE CELLS ACTUALLY COME FROM',
@@ -205,19 +214,19 @@ CTA button: READ WHAT IT INVOLVES.
 Avoid: needles, syringes, blood, laboratory glassware, anything clinical or unsettling.`,
   },
   {
-    oggetto: 'WHAT THE FIRST TREATMENT ACTUALLY INCLUDES',
-    body: `$6,000 is a real amount of money, so it is reasonable to ask what is inside it.
+    oggetto: 'WHAT THE TREATMENT ACTUALLY INVOLVES',
+    body: `$6,000 is a real amount of money, so it is reasonable to ask what the treatment involves.
 
-The evaluation with Dr. Cimikoski, where your joint and your history are assessed and you are told honestly whether you are a candidate. The preparation of the regenerative components — PRP from your own blood, and donated umbilical cord and amniotic stem cells where appropriate. The procedure itself, performed in-office by the physician rather than delegated. And the follow-up afterwards.
+It begins with an evaluation with Dr. Cimikoski, where your joint and your history are assessed and you are told honestly whether you are a candidate. Then the preparation of the regenerative components: PRP from your own blood, and donated umbilical cord and amniotic stem cells where appropriate. The procedure itself, performed in-office by the physician rather than delegated. And the follow-up afterwards.
 
 It is one clinic, in Sandy, under one roof, with the same physician throughout. You are not handed between a sales consultant, a technician and a clinic you never see again.
 
-Every treatment after the first is $2,200, for any area.
+Each further treatment in the same area is $2,200. A different area begins with its own first treatment: $6,000 less 10%, or $5,400.
 
 ${close('See what is involved, step by step.')}`,
     creative: `Landscape 3:2. Navy panel left, photograph right: the real Sandy clinic reception.
-Headline: WHAT THE FIRST TREATMENT INCLUDES.
-Four numbered steps: 1 Physician evaluation — 2 Preparation of the biologics — 3 In-office procedure — 4 Follow-up.
+Headline: WHAT THE TREATMENT ACTUALLY INVOLVES.
+Four numbered steps: 1 Physician evaluation — 2 Preparation of the biologics — 3 In-office procedure — 4 Follow-up. Note: further treatments in the same area $2,200; a new area starts at $5,400 ($6,000 less 10%).
 CTA button: SEE THE STEPS.
 Avoid: treatment-room or procedure photography, gloved hands, equipment.`,
   },
@@ -225,9 +234,9 @@ Avoid: treatment-room or procedure photography, gloved hands, equipment.`,
     oggetto: 'ASK US ANYTHING ABOUT THE PRICE',
     body: `We have been direct about the numbers for a reason: we would rather you decided with them in front of you than discovered them at the end of a sales conversation.
 
-$6,000 for the first treatment. $2,200 for every treatment after, for any area of the body, with no expiry.
+$6,000 for the first treatment. $2,200 for each further treatment in the same area. A new area begins with its own first treatment, $6,000 less 10% ($5,400), and then $2,200 on that area.
 
-If something about that is unclear — how it applies to your situation, what the follow-up involves, what happens if you need more than one area treated — ask. A phone call costs nothing and you are not obliged to book anything at the end of it.
+If something about that is unclear, how it applies to your situation, what the follow-up involves, what happens if you need more than one area treated, ask. A phone call costs nothing and you are not obliged to book anything at the end of it.
 
 And if, after an evaluation, Dr. Cimikoski does not think you are a good candidate, he will tell you. That answer is worth having too.
 
