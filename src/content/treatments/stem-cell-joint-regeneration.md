@@ -65,7 +65,7 @@ It's designed for patients who want to reduce pain and stay active **without** t
 
 Your first treatment is **$6,000**. Every treatment after that is **$2,200** — and that applies whether you come back for the same area or want a different area of the body treated.
 
-So one patient pays $6,000 once, and from then on each further treatment, wherever it is, is $2,200. There is no separate price for a second joint.
+So one patient pays $6,000 once, and from then on each further treatment, wherever it is, is $2,200. There is no separate price for a second joint. Your first visit is $50, credited toward your treatment.
 
 Whether stem cell joint regeneration is right for you is decided by the physician after an evaluation, not by the price list. [Book a consultation](/contact/) and Dr. Cimikoski will tell you honestly whether you are a good candidate.
 

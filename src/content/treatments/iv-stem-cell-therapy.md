@@ -52,7 +52,7 @@ Localized injections are typically used for [joint and orthopedic concerns](/con
 
 ## Straightforward pricing
 
-Your first treatment is **$6,000**. Every treatment after that is **$2,200**.
+Your first treatment is **$6,000**. Every treatment after that is **$2,200**. Your first visit is $50, credited toward your treatment.
 
 Whether IV stem cell therapy is right for you is decided by the physician after an evaluation, not by the price list. [Book a consultation](/contact/) and Dr. Cimikoski will tell you honestly whether it is appropriate for you.
 

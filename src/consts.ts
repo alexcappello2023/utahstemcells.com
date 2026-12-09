@@ -14,6 +14,9 @@ export const SITE = {
 	email: 'info@utahstemcells.com',
 	// Sistema di prenotazione online (scheduler esterno)
 	bookingUrl: 'https://d2oe0ra32qx05a.cloudfront.net/?practiceKey=k_1_60294',
+	// Prima visita a pagamento, scalata dal trattamento (decisione del cliente, 9 dicembre 2026).
+	// Un solo testo, usato ovunque: se cambia, si cambia qui.
+	firstVisitNote: 'Your first visit is $50, credited toward your treatment.',
 	address: {
 		street: '9980 S 300 W, Suite 150',
 		city: 'Sandy',

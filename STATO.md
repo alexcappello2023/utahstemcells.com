@@ -10,6 +10,8 @@
    - **Ammessi solo per le staminali**, e solo queste cifre: **6.000 USD il primo trattamento, 2.200 USD ogni trattamento successivo** (stessa zona o zona diversa; sull'IV senza il "per zona", perche e sistemica).
    - **Dove**: pagine `stem-cell-joint-regeneration` e `iv-stem-cell-therapy` (sezione "Straightforward pricing" + FAQ), **blog automatico** (solo staminali) e `/progress/` (protetta da password).
    - **Per ogni altro trattamento resta vietato**: niente cifre, valuta, "how much", fasce. Non inventare mai altre cifre.
+   - **Seconda eccezione (9 dicembre 2026, decisione del cliente): la PRIMA VISITA costa 50 USD, scalati dal trattamento, per tutti i trattamenti.** Testo unico in `SITE.firstVisitNote` (`src/consts.ts`): "Your first visit is $50, credited toward your treatment." Compare in fasce CTA, moduli, home, contatti, FAQ out-of-town e pagine delle due staminali. Non e un prezzo di trattamento: per gli altri trattamenti restano vietate le cifre. Non e stato chiarito se valga anche per la consulenza telefonica dei pazienti fuori Stato: la pagina out-of-town non dice "free" ne un prezzo per la telefonata.
+   - **MAI scrivere "free consultation" / "free phone consultation"**: sul sito pubblico non ne resta nessuna (tolta il 9 dicembre).
    - **Mai** confronti con i concorrenti o con la chirurgia (dichiarazione comparativa non documentata su un sito medico), assicurazioni in chiave di prezzo, o parole come cheap/affordable/discount.
    - La landing `utahmedicalaesthetics.com` e un progetto separato e **non ha prezzi**.
    - Il 10% sulla seconda zona della newsletter di settembre era un'offerta promozionale, non un prezzo di listino: non e sulle pagine.
