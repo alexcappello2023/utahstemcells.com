@@ -58,7 +58,7 @@ Patients weighing this decision are usually also considering a cortisone shot, P
 
 Every patient starts with a physician evaluation, not a sales pitch. Dr. William Cimikoski or a member of the clinical team reviews your history, current imaging if available, and prior treatments before discussing whether a regenerative option is appropriate — and if it is not, saying so plainly. If imaging is outdated or missing, new imaging may be recommended first. Eligibility is determined by the physician after this individualized review, not by a general checklist applied to everyone who calls.
 
-This is also where cost comes up, since it is a real factor in the decision. Stem cell therapy is priced at **$6,000 for the first treatment and $2,200 for each subsequent treatment**, whether that follow-up treats the same joint or a different one. These figures are discussed in the context of your specific plan, after the physician has confirmed that the therapy is a reasonable option for your knee.
+This is also where cost comes up, since it is a real factor in the decision. Stem cell therapy is priced at **$6,000 for the first treatment and $2,200 for each subsequent treatment on the same joint**; a different joint starts again at $6,000. These figures are discussed in the context of your specific plan, after the physician has confirmed that the therapy is a reasonable option for your knee.
 
 ## Frequently asked questions
 
@@ -72,7 +72,7 @@ No. It is not an FDA-approved cure for arthritis or knee pain, and no clinic sho
 
 ### How much does it cost?
 
-Stem cell therapy is $6,000 for the first treatment and $2,200 for each treatment after that, for the same or a different area. Final eligibility and the recommended plan are determined by the physician after your evaluation — cost is discussed alongside that clinical decision, not instead of it.
+Stem cell therapy is $6,000 for the first treatment and $2,200 for each treatment after that on the same area. A different area starts again at $6,000. Final eligibility and the recommended plan are determined by the physician after your evaluation — cost is discussed alongside that clinical decision, not instead of it.
 
 ### Will it regrow my cartilage or cure my arthritis?
 

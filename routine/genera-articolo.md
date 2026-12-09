@@ -67,8 +67,10 @@ Nel dubbio, metti meno voci o ometti del tutto le due liste.
 ## Regole di CONTENUTO obbligatorie (compliance medica / YMYL)
 
 **PREZZI — consentiti SOLO per le cellule staminali, e SOLO con queste cifre (decisione del cliente, 19 ottobre 2026):**
-- Terapia con cellule staminali: **$6,000 il primo trattamento, $2,200 ogni trattamento successivo**
-  (stessa zona o zona diversa). Puoi citarli dove sono pertinenti, ad esempio in una FAQ sul costo o in un articolo
+- Terapia con cellule staminali: **$6,000 il primo trattamento, $2,200 ogni trattamento successivo SULLA STESSA ZONA**.
+  **Una zona diversa del corpo riparte da $6,000** (regola chiarita dal cliente il 9 dicembre 2026). **MAI** scrivere che
+  $2,200 vale per "qualsiasi zona" o "un'altra articolazione". Non nominare sconti ne percentuali. L'IV e sistemica:
+  sul sito resta "$6,000 il primo, $2,200 i successivi", senza zone. Puoi citarli dove sono pertinenti, ad esempio in una FAQ sul costo o in un articolo
   sul percorso del paziente. Scrivili sempre cosi, in dollari.
 - **NON inventare altre cifre.** Nessuna fascia di prezzo, nessun "da... a...", nessun importo diverso da questi due.
 - **Per ogni altro trattamento (PRP, capelli, estetica, IV vitamine, ormoni, peptidi, ecc.) resta vietato** citare

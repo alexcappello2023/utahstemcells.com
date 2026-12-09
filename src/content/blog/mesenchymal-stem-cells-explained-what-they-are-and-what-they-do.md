@@ -65,7 +65,7 @@ Candidacy is never assumed from a diagnosis alone. A physician needs to review y
 
 If you move forward with an evaluation, Dr. William Cimikoski and the clinical team will review your history and the affected area, discuss realistic expectations, and explain the sourcing and preparation of the donated umbilical/amniotic cells used in treatment. Our guide on [how to choose a stem cell clinic and red flags to avoid](/how-to-choose-a-stem-cell-clinic-red-flags-to-avoid/) outlines the kind of transparency patients should expect from any provider, including us.
 
-Stem cell therapy at Utah Stem Cells is priced at **$6,000 for the first treatment**, with **$2,200 for each subsequent treatment**, whether in the same area or a different one. These figures are set regardless of how many areas are treated in a single session, and final eligibility for treatment is always determined by the physician after your evaluation, not before.
+Stem cell therapy at Utah Stem Cells is priced at **$6,000 for the first treatment**, with **$2,200 for each subsequent treatment on the same area**. A different area of the body starts again at $6,000. Final eligibility for treatment is always determined by the physician after your evaluation, not before.
 
 ## Frequently asked questions
 
@@ -91,6 +91,6 @@ Some laboratory and animal studies suggest MSCs can differentiate into cartilage
 
 ### What is the cost of mesenchymal stem cell therapy at Utah Stem Cells?
 
-Stem cell therapy is $6,000 for the first treatment and $2,200 for each treatment after that, in the same or a different area. Whether you are a candidate is determined by the physician after a personal evaluation.
+Stem cell therapy is $6,000 for the first treatment and $2,200 for each treatment after that on the same area. A different area starts again at $6,000. Whether you are a candidate is determined by the physician after a personal evaluation.
 
 > This article is for general education and is not medical advice or a promise of any particular result. Mesenchymal stem cell therapy is not an FDA-approved cure for any disease, and outcomes vary from patient to patient. Treatment eligibility is determined by a physician after an individual evaluation. Speak with a qualified provider before making any treatment decision.

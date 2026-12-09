@@ -57,7 +57,7 @@ If you move forward with an evaluation, the process typically looks like this:
 3. **Treatment, if appropriate.** For neuropathy, this usually means IV administration of donor-derived mesenchymal stem cells rather than localized joint injections.
 4. **Follow-up.** Symptom tracking after treatment helps the clinical team and the patient assess whether the therapy is providing benefit.
 
-On cost: stem cell therapy at Utah Stem Cells is **$6,000 for the first treatment and $2,200 for each subsequent treatment**, whether that follow-up treatment targets the same area or a different one. These are the only figures we quote, regardless of condition, and whether a given patient is a candidate — and how many treatments might reasonably be considered — is a decision made by the physician after evaluation, not a number decided in advance. If you are still comparing clinics generally, our guide on [red flags to avoid when choosing a stem cell clinic](/how-to-choose-a-stem-cell-clinic-red-flags-to-avoid/) is a useful independent checklist.
+On cost: stem cell therapy at Utah Stem Cells is **$6,000 for the first treatment and $2,200 for each subsequent treatment on the same area**; a different area of the body starts again at $6,000. These are the only figures we quote, regardless of condition, and whether a given patient is a candidate — and how many treatments might reasonably be considered — is a decision made by the physician after evaluation, not a number decided in advance. If you are still comparing clinics generally, our guide on [red flags to avoid when choosing a stem cell clinic](/how-to-choose-a-stem-cell-clinic-red-flags-to-avoid/) is a useful independent checklist.
 
 ## Frequently asked questions
 

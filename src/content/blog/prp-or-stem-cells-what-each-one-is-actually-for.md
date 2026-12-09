@@ -68,7 +68,7 @@ Yes, and at Utah Stem Cells, stem cell joint regeneration is typically delivered
 
 ### How much does each treatment cost?
 
-Stem cell therapy at Utah Stem Cells is $6,000 for your first treatment and $2,200 for each treatment after that, whether it's a repeat session for the same joint or a different area of the body. Whether you're actually a candidate, and which approach fits your situation, is decided by the physician at your consultation — that conversation comes before any pricing discussion matters.
+Stem cell therapy at Utah Stem Cells is $6,000 for your first treatment and $2,200 for each repeat treatment on the same joint. A different area of the body starts again at $6,000. Whether you're actually a candidate, and which approach fits your situation, is decided by the physician at your consultation — that conversation comes before any pricing discussion matters.
 
 ### Is stem cell therapy FDA-approved?
 

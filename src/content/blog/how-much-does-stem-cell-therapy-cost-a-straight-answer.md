@@ -1,7 +1,7 @@
 ---
 title: "How Much Does Stem Cell Therapy Cost? A Straight Answer"
 metaTitle: "How Much Does Stem Cell Therapy Cost? | Utah Stem Cells"
-description: "How much does stem cell therapy cost? At Utah Stem Cells the first treatment is $6,000 and each one after is $2,200. Here is how it works. Book a consultation."
+description: "How much does stem cell therapy cost? At Utah Stem Cells the first treatment is $6,000 and further treatments on the same area are $2,200. Book a consultation."
 pubDate: "2026-12-15"
 author: "Dr. William Cimikoski"
 hero: "/blog-images/how-much-does-stem-cell-therapy-cost-a-straight-answer-hero.webp"
@@ -16,20 +16,20 @@ relatedConditions:
   - "back-pain"
 ---
 
-If you have been searching for how much stem cell therapy costs, you have probably noticed how many clinics avoid giving a number. Here is ours. At Utah Stem Cells, your first stem cell treatment is **$6,000**, and every treatment after that is **$2,200**, whether it is another session for the same area or treatment for a different area of the body. Those are our prices as of December 2026.
+If you have been searching for how much stem cell therapy costs, you have probably noticed how many clinics avoid giving a number. Here is ours. At Utah Stem Cells, your first stem cell treatment is **$6,000**, and each further treatment on the same area is **$2,200**. A different area of the body starts again at **$6,000**. Those are our prices as of December 2026.
 
 The rest of this article explains how that works in practice, why prices differ so much from one clinic to another, what to ask before you pay anyone for stem cell therapy, and what to know about insurance. One point comes before all of it: whether stem cell therapy is right for you is a medical decision, made by the physician after an evaluation. A price list cannot answer that question.
 
 ## How pricing works at Utah Stem Cells
 
-There are only two numbers to remember. The first treatment is $6,000. Every treatment after it is $2,200.
+There are only two numbers to remember. The first treatment of an area is $6,000. Each further treatment of that same area is $2,200.
 
-The second number does not depend on where on the body the treatment goes. Two examples show what that means:
+A different area of the body is a new treatment area, so it starts again at $6,000. Any offers that apply are explained at your consultation. Two examples show what that means:
 
 - A patient is treated for knee pain and pays $6,000 for that first treatment. If the physician later recommends another session for the same knee, that session is $2,200.
-- The same patient later asks about a shoulder. Treating the shoulder is also $2,200, the same price as a repeat session. There is no separate, higher price for a second joint.
+- The same patient later asks about a shoulder. The shoulder is a different area, so treating it starts again at $6,000, and further sessions on the shoulder are $2,200.
 
-These examples are illustrations of how the pricing works, not descriptions of real patients. The same two prices apply to [IV stem cell therapy](/iv-stem-cell-therapy/).
+These examples are illustrations of how the pricing works, not descriptions of real patients. [IV stem cell therapy](/iv-stem-cell-therapy/) works through the bloodstream rather than on one area, so it is priced as $6,000 for the first treatment and $2,200 for each one after it.
 
 How many treatments you need, if any, is decided by the physician after your evaluation. It would not be honest to guess in an article, and the answer differs from person to person.
 
@@ -81,11 +81,11 @@ A clinic that answers these plainly is giving you the information you need. A cl
 
 ### How much does stem cell therapy cost at Utah Stem Cells?
 
-The first treatment is $6,000 and each treatment after that is $2,200. Whether treatment is appropriate for you is decided by the physician at your consultation.
+The first treatment is $6,000 and each further treatment on the same area is $2,200. A different area starts again at $6,000. Whether treatment is appropriate for you is decided by the physician at your consultation.
 
 ### Is the second treatment still $2,200 if it is for a different area?
 
-Yes. Every treatment after the first is $2,200, whether it is a further session for the same area or treatment for a different area of the body.
+No. $2,200 applies to further treatments on the same area. A different area of the body starts again at $6,000, and any offers that apply are explained at your consultation.
 
 ### Does insurance cover stem cell therapy?
 
@@ -93,7 +93,7 @@ Most insurers treat stem cell therapy for joint pain and similar uses as investi
 
 ### Is IV stem cell therapy priced differently?
 
-No. The same two prices apply: $6,000 for the first treatment and $2,200 for each one after it.
+IV stem cell therapy is systemic, so it is not tied to one area: $6,000 for the first treatment and $2,200 for each one after it.
 
 ### Why do stem cell therapy prices vary so much between clinics?
 

@@ -67,7 +67,7 @@ Candidacy isn't something you can determine from an article online. It depends o
 
 A typical visit starts with a review of your history, imaging if available, and a physical exam of the shoulder. If stem cell therapy or [stem cell joint regeneration](/stem-cell-joint-regeneration/) is appropriate, the donated cell product is thawed and prepared, then injected into the joint or surrounding soft tissue under guidance for accuracy. Many patients return to light activity the same day, with instructions on what to avoid while the shoulder settles.
 
-On cost: stem cell therapy at Utah Stem Cells is **$6,000 for the first treatment and $2,200 for each treatment after that**, whether it's the same area or a different one. These are the only figures we can confirm, and they apply specifically to stem cell therapy — not to every regenerative service we offer. As always, whether treatment is appropriate for your shoulder is something your physician determines after an evaluation, not something decided by price alone.
+On cost: stem cell therapy at Utah Stem Cells is **$6,000 for the first treatment and $2,200 for each treatment after that on the same area**; a different area of the body starts again at $6,000. These are the only figures we can confirm, and they apply specifically to stem cell therapy — not to every regenerative service we offer. As always, whether treatment is appropriate for your shoulder is something your physician determines after an evaluation, not something decided by price alone.
 
 ## Frequently asked questions
 
