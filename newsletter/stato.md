@@ -930,3 +930,18 @@ controllo (`timeout` inesistente su questo Mac) non è mai partito; l'altra sess
 Il tab **Nov26 Staminali** del Google Sheet contiene ancora i testi vecchi (non aggiornato).
 
 **Test**: inviato a alex.cappello@gmail.com il test della campagna **67** (email 1/6). Nessuna campagna programmata.
+
+## Via alla prima email (9 dicembre 2026)
+
+**Via di Alex**: dopo aver letto il test, ha chiesto di mandare l'email 1/6 alle **10:00 di Utah di oggi**.
+Campagna **67** (*YOU SHOULD NOT HAVE TO CALL TO FIND OUT THE PRICE*) programmata per **mer 9/12 10:00 MST**
+(18:00 in Italia), a tutta la lista (liste 2, 3, 4, 6, 7, 8, 11, 12, 13), circa 3.415 destinatari.
+Controlli prima di programmare: bozza senza data, $5.400 presente, nessuna frase "qualsiasi zona", liste giuste.
+Le altre 5 (68-72) restano **bozze senza data**; in coda c'è solo la 67.
+
+**Aperto (Alex, 9/12)**: opzione A (scrivere anche sul sito il −10% / $5.400) **non applicata**. Alex ha risposto
+"sembrerebbe fisso il 10%" ma stamattina un'altra sessione aveva deciso che sul sito non si nominano sconti né
+percentuali. Tocca 14 punti: pagina articolazioni (2), 7 articoli del blog (13 frasi), regole del blog, STATO,
+/progress/. In attesa di conferma scritta del cliente (il 10% è fisso? va scritto sul sito?) e del "procedi" di Alex.
+Finché non si decide, **sito** ("una zona diversa riparte da $6.000, offerte in consulenza") ed **email** ($5.400)
+non si contraddicono ma non coincidono.
