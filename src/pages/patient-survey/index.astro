@@ -1,0 +1,574 @@
+---
+// Anonymous patient satisfaction survey (content from the clinic's paper form).
+// Page is public by link / QR code but NOT indexed, NOT in the menu, NOT in the sitemap.
+// On submit: (1) an email via Web3Forms, (2) one row in the clinic's Google Sheet
+// (Apps Script web app, see survey/sheet-collector.gs). Nothing identifying is collected:
+// no name/email/phone fields, no page URL, no IP, and NO call to the Make/Brevo lead webhook.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+// Google Apps Script web app that appends one row to the survey Sheet.
+// Leave empty until the script is deployed: the survey then sends only the email.
+const SHEET_ENDPOINT = '';
+
+const visitTypes = ['First consultation', 'Treatment', 'Follow-up', 'Other'];
+const sources = [
+	'Google search / ad',
+	'Social media',
+	'Friend or family',
+	'Healthcare provider',
+	'Returning patient',
+	'Other / not sure',
+];
+const aspects = [
+	{ key: 'r01', label: 'Ease of booking an appointment' },
+	{ key: 'r02', label: 'Telephone / message communication' },
+	{ key: 'r03', label: 'Reception and welcome' },
+	{ key: 'r04', label: 'Waiting time' },
+	{ key: 'r05', label: 'Staff courtesy and professionalism' },
+	{ key: 'r06', label: 'Cleanliness and comfort' },
+	{ key: 'r07', label: 'Physician’s attention and respect' },
+	{ key: 'r08', label: 'Clarity of the physician’s explanations' },
+	{ key: 'r09', label: 'Explanation of benefits, risks and alternatives' },
+	{ key: 'r10', label: 'Opportunity to ask questions' },
+	{ key: 'r11', label: 'Clarity of pricing and payment options' },
+	{ key: 'r12', label: 'Overall experience' },
+];
+const confidence = [
+	'Very confident',
+	'Somewhat confident',
+	'Neutral',
+	'Not very confident',
+	'Not at all confident',
+	'N/A',
+];
+const cost = [
+	'Affordable',
+	'Manageable but expensive',
+	'Unaffordable',
+	'Unclear pricing',
+	'N/A / no treatment discussed',
+];
+const otherClinic = ['Yes', 'No', 'Prefer not to answer'];
+const comparison = [
+	'Price',
+	'Location',
+	'Reputation / reviews',
+	'Availability',
+	'Treatment options',
+	'Scientific evidence',
+	'Other',
+];
+const decision = [
+	'Already received treatment',
+	'Scheduled treatment',
+	'Still deciding',
+	'Decided not to proceed',
+	'N/A',
+];
+const hesitation = [
+	'Cost / financial limitations',
+	'Timing / availability',
+	'Uncertainty about effectiveness',
+	'Concerns about risks',
+	'Need more information',
+	'Prefer another clinic',
+	'Need a second opinion',
+	'Treatment not recommended',
+	'Felt pressured',
+	'Other / prefer not to answer',
+];
+const recommend = ['Definitely yes', 'Probably yes', 'Not sure', 'Probably not', 'Definitely not'];
+const scale = ['1', '2', '3', '4', '5', 'N/A'];
+---
+
+<BaseLayout
+	title="Patient Feedback Survey | Utah Stem Cells"
+	description="An anonymous, voluntary survey that helps Utah Stem Cells improve the patient experience."
+	canonicalPath="/patient-survey/"
+	noindex={true}
+>
+	<section class="section survey">
+		<div class="container container-narrow">
+			<div id="survey-wrap" data-endpoint={SHEET_ENDPOINT}>
+				<header class="survey-head">
+					<p class="eyebrow">Patient feedback</p>
+					<h1>Patient Satisfaction &amp; Experience Survey</h1>
+					<p class="survey-intro">
+						Your honest feedback helps us improve. This survey is <strong>anonymous and voluntary</strong>. Please do
+						not include your name, contact details or medical information. Your answers will not affect your care.
+					</p>
+				</header>
+
+				<noscript>
+					<p class="survey-error">This survey needs JavaScript to be submitted. Please enable it and reload the page.</p>
+				</noscript>
+
+				<form id="survey-form" class="survey-form" novalidate>
+					<!-- Honeypot: bots fill this; real people never see it -->
+					<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+					<fieldset class="q">
+						<legend><span class="qn">1.</span> About your visit</legend>
+						<div class="opts">
+							{visitTypes.map((v) => (
+								<label class="opt"><input type="radio" name="visit" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">2.</span> How did you first hear about us?</legend>
+						<div class="opts">
+							{sources.map((v) => (
+								<label class="opt"><input type="radio" name="source" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<div class="q">
+						<h2 class="q-title"><span class="qn">3.</span> Please rate your experience</h2>
+						<p class="hint">1 = Very dissatisfied · 5 = Very satisfied · N/A = Not applicable</p>
+						<div class="grid">
+							{aspects.map((a) => (
+								<div class="row" role="radiogroup" aria-labelledby={`lbl-${a.key}`}>
+									<span class="rlabel" id={`lbl-${a.key}`}>{a.label}</span>
+									<div class="scale">
+										{scale.map((s) => (
+											<label class="pill">
+												<input type="radio" name={a.key} value={s} />
+												<span>{s}</span>
+											</label>
+										))}
+									</div>
+								</div>
+							))}
+						</div>
+					</div>
+
+					<fieldset class="q">
+						<legend><span class="qn">4.</span> How confident did you feel in the physician’s recommendations?</legend>
+						<div class="opts">
+							{confidence.map((v) => (
+								<label class="opt"><input type="radio" name="confidence" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">5.</span> How did you feel about the cost of the proposed treatment?</legend>
+						<div class="opts">
+							{cost.map((v) => (
+								<label class="opt"><input type="radio" name="cost" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">6.</span> Have you considered another clinic for similar care?</legend>
+						<div class="opts">
+							{otherClinic.map((v) => (
+								<label class="opt"><input type="radio" name="other_clinic" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+						<p class="sub">If yes, what influenced your comparison? <span class="hint-inline">Select all that apply.</span></p>
+						<div class="opts">
+							{comparison.map((v) => (
+								<label class="opt"><input type="checkbox" name="comparison" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">7.</span> What is your current treatment decision?</legend>
+						<div class="opts">
+							{decision.map((v) => (
+								<label class="opt"><input type="radio" name="decision" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">8.</span> If you are unsure or decided not to proceed, why?</legend>
+						<p class="hint">Select all that apply. Skip if not relevant.</p>
+						<div class="opts">
+							{hesitation.map((v) => (
+								<label class="opt"><input type="checkbox" name="hesitation" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<fieldset class="q">
+						<legend><span class="qn">9.</span> Would you recommend our clinic to others?</legend>
+						<div class="opts">
+							{recommend.map((v) => (
+								<label class="opt"><input type="radio" name="recommend" value={v} /> <span>{v}</span></label>
+							))}
+						</div>
+					</fieldset>
+
+					<div class="q">
+						<label class="q-title" for="comments"><span class="qn">10.</span> What did we do well, and what could we improve?</label>
+						<p class="hint">Please avoid including any information that could identify you.</p>
+						<textarea id="comments" name="comments" rows="5" maxlength="2000"></textarea>
+					</div>
+
+					<p id="survey-error" class="survey-error" role="alert" hidden></p>
+					<button type="submit" class="btn btn-primary" id="survey-submit">Submit anonymously</button>
+					<p class="survey-foot">
+						Thank you for helping us improve. For urgent medical concerns, please speak directly with a member of our
+						clinical team.
+					</p>
+				</form>
+
+				<div id="survey-done" class="survey-done" hidden>
+					<div class="done-check" aria-hidden="true">
+						<svg viewBox="0 0 24 24" width="34" height="34"
+							><path
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								d="M20 6 9 17l-5-5"></path></svg
+						>
+					</div>
+					<h2>Thank you</h2>
+					<p>Your anonymous feedback has been received. It helps us improve the experience for every patient.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+</BaseLayout>
+
+<script>
+	// Single-question labels used in the email (the Sheet receives the short keys).
+	const LABELS: Record<string, string> = {
+		visit: '1. About your visit',
+		source: '2. How did you first hear about us',
+		r01: '3. Ease of booking an appointment',
+		r02: '3. Telephone / message communication',
+		r03: '3. Reception and welcome',
+		r04: '3. Waiting time',
+		r05: '3. Staff courtesy and professionalism',
+		r06: '3. Cleanliness and comfort',
+		r07: '3. Physician’s attention and respect',
+		r08: '3. Clarity of the physician’s explanations',
+		r09: '3. Explanation of benefits, risks and alternatives',
+		r10: '3. Opportunity to ask questions',
+		r11: '3. Clarity of pricing and payment options',
+		r12: '3. Overall experience',
+		confidence: '4. Confidence in the physician’s recommendations',
+		cost: '5. Cost of the proposed treatment',
+		other_clinic: '6. Considered another clinic',
+		comparison: '6b. What influenced the comparison',
+		decision: '7. Current treatment decision',
+		hesitation: '8. Reasons for being unsure / not proceeding',
+		recommend: '9. Would recommend the clinic',
+		comments: '10. What we did well / could improve',
+	};
+
+	const wrap = document.getElementById('survey-wrap') as HTMLElement | null;
+	const form = document.getElementById('survey-form') as HTMLFormElement | null;
+	const errBox = document.getElementById('survey-error') as HTMLElement | null;
+	const done = document.getElementById('survey-done') as HTMLElement | null;
+	const btn = document.getElementById('survey-submit') as HTMLButtonElement | null;
+
+	function showError(msg: string) {
+		if (!errBox) return;
+		errBox.textContent = msg;
+		errBox.hidden = false;
+		errBox.scrollIntoView({ block: 'center', behavior: 'smooth' });
+	}
+
+	if (wrap && form) {
+		form.addEventListener('submit', async (ev) => {
+			ev.preventDefault();
+			if (errBox) errBox.hidden = true;
+
+			// Honeypot: pretend success, send nothing.
+			const hp = form.elements.namedItem('botcheck') as HTMLInputElement | null;
+			if (hp && hp.checked) {
+				form.hidden = true;
+				if (done) done.hidden = false;
+				return;
+			}
+
+			// Collect answers (single values, multi-selects joined with "; ").
+			const answers: Record<string, string> = {};
+			Object.keys(LABELS).forEach((key) => {
+				const nodes = form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>(`[name="${key}"]`);
+				if (!nodes.length) return;
+				const first = nodes[0];
+				if (first instanceof HTMLTextAreaElement) {
+					const t = first.value.trim();
+					if (t) answers[key] = t;
+					return;
+				}
+				const picked = Array.from(nodes as NodeListOf<HTMLInputElement>)
+					.filter((n) => n.checked)
+					.map((n) => n.value);
+				if (picked.length) answers[key] = picked.join('; ');
+			});
+
+			if (!Object.keys(answers).length) {
+				showError('Please answer at least one question before submitting.');
+				return;
+			}
+
+			if (btn) {
+				btn.disabled = true;
+				btn.textContent = 'Sending…';
+			}
+
+			// 1) Email through Web3Forms. Human-readable keys; nothing identifying.
+			const email: Record<string, string> = {
+				access_key: '095b64c3-7af1-4c87-88f2-1fd6198161b9',
+				subject: 'New anonymous patient survey — Utah Stem Cells',
+				from_name: 'Utah Stem Cells survey',
+			};
+			Object.keys(answers).forEach((k) => (email[LABELS[k]] = answers[k]));
+
+			try {
+				const res = await fetch('https://api.web3forms.com/submit', {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+					body: JSON.stringify(email),
+				});
+				const data = await res.json().catch(() => ({}));
+				if (!res.ok || data.success === false) throw new Error('send failed');
+			} catch (e) {
+				if (btn) {
+					btn.disabled = false;
+					btn.textContent = 'Submit anonymously';
+				}
+				showError('Sorry, we could not send your answers. Please try again in a moment.');
+				return;
+			}
+
+			// 2) One row in the clinic's Google Sheet (fire and forget; never blocks the thank-you).
+			try {
+				const endpoint = wrap.dataset.endpoint;
+				if (endpoint && navigator.sendBeacon) {
+					navigator.sendBeacon(endpoint, new URLSearchParams(answers));
+				}
+			} catch (e) {
+				/* the email already went out */
+			}
+
+			form.hidden = true;
+			if (done) {
+				done.hidden = false;
+				done.scrollIntoView({ block: 'start', behavior: 'smooth' });
+			}
+		});
+	}
+</script>
+
+<style>
+	.survey {
+		padding-block: var(--space-12);
+	}
+	.survey-head {
+		text-align: center;
+		margin-bottom: var(--space-8);
+	}
+	.survey-intro {
+		color: var(--color-text-muted);
+		max-width: 60ch;
+		margin: 0 auto;
+	}
+	.survey-form {
+		display: grid;
+		gap: var(--space-6);
+	}
+	.q {
+		background: #fff;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-lg);
+		padding: var(--space-6);
+		margin: 0;
+		min-width: 0;
+		box-shadow: var(--shadow-sm);
+	}
+	.q legend,
+	.q-title {
+		font-family: var(--font-display);
+		font-weight: 600;
+		font-size: var(--text-lg);
+		line-height: 1.3;
+		padding: 0;
+		margin: 0 0 var(--space-3);
+		display: block;
+	}
+	.q legend {
+		float: left;
+		width: 100%;
+		margin-bottom: var(--space-3);
+	}
+	.q legend + * {
+		clear: both;
+	}
+	.qn {
+		color: var(--color-primary-dark);
+		margin-right: 0.25em;
+	}
+	.hint,
+	.sub {
+		font-size: var(--text-sm);
+		color: var(--color-text-muted);
+		margin: 0 0 var(--space-3);
+	}
+	.sub {
+		margin-top: var(--space-5);
+		font-weight: 500;
+		color: var(--color-text);
+	}
+	.hint-inline {
+		font-weight: 400;
+		color: var(--color-text-muted);
+	}
+	.opts {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-2) var(--space-3);
+	}
+	.opt {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5em;
+		padding: 0.55em 0.9em;
+		border: 1px solid var(--color-border);
+		border-radius: 999px;
+		background: var(--color-bg-soft);
+		font-size: var(--text-sm);
+		cursor: pointer;
+		line-height: 1.3;
+	}
+	.opt:has(input:checked) {
+		border-color: var(--color-primary);
+		background: #fff;
+		box-shadow: 0 0 0 1px var(--color-primary);
+	}
+	.opt:has(input:focus-visible) {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 2px;
+	}
+	.opt input {
+		accent-color: var(--color-primary);
+		margin: 0;
+	}
+
+	/* Rating grid: one card per aspect, six pills per row */
+	.grid {
+		display: grid;
+		gap: var(--space-4);
+	}
+	.row {
+		border-top: 1px solid var(--color-border);
+		padding-top: var(--space-4);
+		min-width: 0;
+	}
+	.rlabel {
+		display: block;
+		font-weight: 500;
+		margin-bottom: var(--space-2);
+	}
+	.scale {
+		display: grid;
+		grid-template-columns: repeat(6, 1fr);
+		gap: var(--space-2);
+		max-width: 26rem;
+	}
+	.pill {
+		position: relative;
+		cursor: pointer;
+	}
+	.pill input {
+		position: absolute;
+		opacity: 0;
+		inset: 0;
+		cursor: pointer;
+		margin: 0;
+	}
+	.pill span {
+		display: block;
+		text-align: center;
+		padding: 0.55em 0;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-sm);
+		background: var(--color-bg-soft);
+		font-size: var(--text-sm);
+		font-weight: 500;
+	}
+	.pill input:checked + span {
+		background: var(--color-primary);
+		border-color: var(--color-primary);
+		color: #fff;
+	}
+	.pill input:focus-visible + span {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 2px;
+	}
+	@media (min-width: 720px) {
+		.row {
+			display: grid;
+			grid-template-columns: 1fr 26rem;
+			align-items: center;
+			gap: var(--space-4);
+		}
+		.rlabel {
+			margin: 0;
+		}
+	}
+
+	textarea {
+		width: 100%;
+		font-family: var(--font-sans);
+		font-size: var(--text-base);
+		padding: 0.7em 0.9em;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-sm);
+		background: var(--color-bg-soft);
+		resize: vertical;
+	}
+	textarea:focus {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 1px;
+		background: #fff;
+	}
+	.survey-form > button {
+		justify-self: start;
+	}
+	.survey-foot {
+		font-size: var(--text-sm);
+		color: var(--color-text-muted);
+		margin: 0;
+	}
+	.survey-error {
+		margin: 0;
+		padding: var(--space-3) var(--space-4);
+		border: 1px solid #c0392b;
+		border-radius: var(--radius-sm);
+		background: #fdf1ef;
+		color: #8e2a1f;
+		font-size: var(--text-sm);
+	}
+	.survey-done {
+		text-align: center;
+		padding-block: var(--space-12);
+	}
+	.done-check {
+		width: 64px;
+		height: 64px;
+		margin: 0 auto var(--space-4);
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		background: var(--color-bg-soft);
+		color: var(--color-primary-dark);
+	}
+	/* Honeypot — hidden from humans */
+	.hp {
+		display: none !important;
+	}
+</style>
