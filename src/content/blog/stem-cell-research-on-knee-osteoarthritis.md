@@ -30,4 +30,4 @@ Prolotherapy has been practiced for over 80 years by a small group of physicians
 
 Knee osteoarthritis can lead to very painful situations, and we want to ensure you are getting all the information before deciding on a therapy that is best suited for you.
 
-*Do you suffer from knee osteoarthritis? Utah Stem Cells may have a solution for you. Give us a call to schedule an appointment. 385-240-1000*
+*Do you suffer from knee osteoarthritis? Utah Stem Cells may have a solution for you. Give us a call to schedule an appointment. (801) 999-4860*

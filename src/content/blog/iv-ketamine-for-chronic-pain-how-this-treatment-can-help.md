@@ -55,4 +55,4 @@ considering ketamine therapy.
 
 [Ketamine therapy](/ketamine-therapy/) is an emerging treatment for chronic pain. If you would like to try Ketamine, talk with your care team. Mention other treatments you have tried, medication you take, and any underlying health conditions. If you decide to pursue ketamine therapy, work with a qualified treatment center that has board-certified physicians on staff.
 
-Utah Stem Cells is a clinic that will help you with ketamine treatment. Content them at [385-240-1000](tel:385-240-1000). Visit their website at []() for more information and a consultation for pain relief using Ketamine IV therapy.
+Utah Stem Cells is a clinic that will help you with ketamine treatment. Content them at [(801) 999-4860](tel:+18019994860). Visit their website at []() for more information and a consultation for pain relief using Ketamine IV therapy.

@@ -36,7 +36,7 @@ Another example comes from the University of Toronto, were 4 case studies evalua
 
 [Dr. Cimikoski](/about/) is a highly experienced, AAOM certified, medical toxicologist, who specializes in [Joint Regeneration](/stem-cell-joint-regeneration/). If you are suffering from back pain, hip pain, or any debilitating pain, and live in Utah, we recommend you come in for a consultation. We have two locations, one in Park City (at the Westgate Resort) and in Sandy UT
 
-[Contact us](/contact/) today at (385) 213-3006.
+[Contact us](/contact/) today at (801) 999-4860.
 
 *1. Singla V, Batra YK, Bharti N, Goni VG, Marwaha N. Steroid versus Platelet-Rich Plasma in Ultrasound-Guided Sacroiliac Joint Injection for Chronic Low Back Pain. Pain Pract. 2016 Sep 27.*
 
