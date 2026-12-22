@@ -7,8 +7,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 // Google Apps Script web app that appends one row to the survey Sheet.
-// Leave empty until the script is deployed: the survey then sends only the email.
-const SHEET_ENDPOINT = '';
+// If left empty the survey sends only the email.
+const SHEET_ENDPOINT =
+	'https://script.google.com/macros/s/AKfycbyraM-Zfh48Uc1eYIQfJnsmvffM4NFmr2-eXofW-sHJbHVIAerqRnD9Q_zjOQyrz865/exec';
 
 const visitTypes = ['First consultation', 'Treatment', 'Follow-up', 'Other'];
 const sources = [
