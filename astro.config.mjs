@@ -10,7 +10,7 @@ export default defineConfig({
 		mdx(),
 		// /progress/ è l'area cliente e /patient-survey/ il sondaggio anonimo:
 		// entrambe fuori dalla sitemap (e noindex nella pagina).
-		sitemap({ filter: (page) => !page.includes('/progress/') && !page.includes('/patient-survey/') }),
+		sitemap({ filter: (page) => !page.includes('/progress/') && !page.includes('/patient-survey/') && !page.includes('/newsletter/') }),
 	],
 	// Prefetch internal pages on hover → near-instant navigation.
 	prefetch: { prefetchAll: true, defaultStrategy: 'hover' },

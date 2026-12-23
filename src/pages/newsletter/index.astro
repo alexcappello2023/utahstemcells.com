@@ -1,0 +1,284 @@
+---
+// Newsletter sign-up page: email + explicit privacy/marketing consent.
+// Public by link only: NOT indexed, NOT in the menu, NOT in the sitemap.
+// On submit: (1) an email to the clinic through Web3Forms (record of the sign-up and
+// of the consent, and a safety net), (2) once connected, one call to a Make webhook
+// that adds the contact to the Brevo newsletter list.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+// Make webhook (→ Brevo newsletter list). Leave empty until the Make scenario exists:
+// with an empty value the page still works and sends only the email to the clinic.
+const NEWSLETTER_WEBHOOK = '';
+
+const SOURCE = 'utahstemcells.com — newsletter page';
+const CONSENT_TEXT =
+	'I agree to receive email newsletters from Utah Stem Cells and I have read the Privacy Policy. I can unsubscribe at any time.';
+---
+
+<BaseLayout
+	title="Newsletter | Utah Stem Cells"
+	description="Sign up for the Utah Stem Cells newsletter: educational articles and clinic updates, delivered by email."
+	canonicalPath="/newsletter/"
+	noindex={true}
+>
+	<section class="section nl">
+		<div class="container container-narrow">
+			<div class="nl-card" id="nl-wrap" data-webhook={NEWSLETTER_WEBHOOK} data-source={SOURCE} data-consent={CONSENT_TEXT}>
+				<header class="nl-head">
+					<p class="eyebrow">Newsletter</p>
+					<h1>Stay in touch with Utah Stem Cells</h1>
+					<p class="nl-intro">
+						Leave your email address to receive our newsletter: educational articles and updates from the clinic.
+						Newsletters are for general information and are not medical advice.
+					</p>
+				</header>
+
+				<noscript>
+					<p class="nl-error">This form needs JavaScript to be submitted. Please enable it and reload the page.</p>
+				</noscript>
+
+				<form id="nl-form" class="nl-form" novalidate>
+					<!-- Honeypot: bots fill this; real people never see it -->
+					<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+					<label class="nl-field">
+						<span>Email address</span>
+						<input type="email" name="email" id="nl-email" autocomplete="email" inputmode="email" maxlength="254" required />
+					</label>
+
+					<label class="nl-consent">
+						<input type="checkbox" name="consent" id="nl-consent" required />
+						<span>
+							I agree to receive email newsletters from Utah Stem Cells and I have read the{' '}
+							<a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>. I can unsubscribe at any time.
+						</span>
+					</label>
+
+					<p id="nl-error" class="nl-error" role="alert" hidden></p>
+					<button type="submit" class="btn btn-primary" id="nl-submit">Subscribe</button>
+					<p class="nl-foot">
+						We use your email address only to send you the newsletter. Every email contains an unsubscribe link.
+					</p>
+				</form>
+
+				<div id="nl-done" class="nl-done" hidden>
+					<div class="done-check" aria-hidden="true">
+						<svg viewBox="0 0 24 24" width="34" height="34"
+							><path
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								d="M20 6 9 17l-5-5"></path></svg
+						>
+					</div>
+					<h2>Thank you</h2>
+					<p>Your subscription request has been received. You can unsubscribe at any time from any newsletter.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+</BaseLayout>
+
+<script>
+	const wrap = document.getElementById('nl-wrap') as HTMLElement | null;
+	const form = document.getElementById('nl-form') as HTMLFormElement | null;
+	const errBox = document.getElementById('nl-error') as HTMLElement | null;
+	const done = document.getElementById('nl-done') as HTMLElement | null;
+	const btn = document.getElementById('nl-submit') as HTMLButtonElement | null;
+	const emailInput = document.getElementById('nl-email') as HTMLInputElement | null;
+	const consentInput = document.getElementById('nl-consent') as HTMLInputElement | null;
+
+	function showError(msg: string) {
+		if (!errBox) return;
+		errBox.textContent = msg;
+		errBox.hidden = false;
+	}
+
+	if (wrap && form && emailInput && consentInput) {
+		form.addEventListener('submit', async (ev) => {
+			ev.preventDefault();
+			if (errBox) errBox.hidden = true;
+
+			// Honeypot: pretend success, send nothing.
+			const hp = form.elements.namedItem('botcheck') as HTMLInputElement | null;
+			if (hp && hp.checked) {
+				form.hidden = true;
+				if (done) done.hidden = false;
+				return;
+			}
+
+			const email = emailInput.value.trim();
+			if (!email || !emailInput.checkValidity()) {
+				showError('Please enter a valid email address.');
+				emailInput.focus();
+				return;
+			}
+			if (!consentInput.checked) {
+				showError('Please tick the box to confirm your consent.');
+				consentInput.focus();
+				return;
+			}
+
+			if (btn) {
+				btn.disabled = true;
+				btn.textContent = 'Sending…';
+			}
+
+			const consentText = wrap.dataset.consent || '';
+			const source = wrap.dataset.source || 'website';
+			const consentAt = new Date().toISOString();
+
+			// 1) Email to the clinic through Web3Forms (record of sign-up and consent).
+			try {
+				const res = await fetch('https://api.web3forms.com/submit', {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+					body: JSON.stringify({
+						access_key: '095b64c3-7af1-4c87-88f2-1fd6198161b9',
+						subject: 'New newsletter subscription — Utah Stem Cells',
+						from_name: 'Utah Stem Cells newsletter',
+						email,
+						'Consent given': 'Yes',
+						'Consent text': consentText,
+						'Consent date (UTC)': consentAt,
+						Source: source,
+					}),
+				});
+				const data = await res.json().catch(() => ({}));
+				if (!res.ok || data.success === false) throw new Error('send failed');
+			} catch (e) {
+				if (btn) {
+					btn.disabled = false;
+					btn.textContent = 'Subscribe';
+				}
+				showError('Sorry, we could not complete your subscription. Please try again in a moment.');
+				return;
+			}
+
+			// 2) Make webhook → Brevo newsletter list (fire and forget; never blocks the thank-you).
+			try {
+				const hook = wrap.dataset.webhook;
+				if (hook && navigator.sendBeacon) {
+					const fd = new FormData();
+					fd.append('email', email);
+					fd.append('consent', 'yes');
+					fd.append('consent_text', consentText);
+					fd.append('consent_at', consentAt);
+					fd.append('source', source);
+					fd.append('page', location.href);
+					navigator.sendBeacon(hook, fd);
+				}
+			} catch (e) {
+				/* the email already went out */
+			}
+
+			form.hidden = true;
+			if (done) {
+				done.hidden = false;
+				done.scrollIntoView({ block: 'center', behavior: 'smooth' });
+			}
+		});
+	}
+</script>
+
+<style>
+	.nl {
+		padding-block: var(--space-12);
+	}
+	.nl-card {
+		background: #fff;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-lg);
+		padding: var(--space-8);
+		box-shadow: var(--shadow-sm);
+	}
+	.nl-head {
+		text-align: center;
+		margin-bottom: var(--space-6);
+	}
+	.nl-intro {
+		color: var(--color-text-muted);
+		max-width: 52ch;
+		margin: 0 auto;
+	}
+	.nl-form {
+		display: grid;
+		gap: var(--space-4);
+	}
+	.nl-field {
+		display: grid;
+		gap: var(--space-2);
+		font-family: var(--font-display);
+		font-weight: 500;
+		font-size: var(--text-sm);
+	}
+	.nl-field input {
+		font-family: var(--font-sans);
+		font-size: var(--text-base);
+		padding: 0.7em 0.9em;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius-sm);
+		background: var(--color-bg-soft);
+	}
+	.nl-field input:focus {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 1px;
+		background: #fff;
+	}
+	.nl-consent {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		gap: var(--space-3);
+		align-items: start;
+		font-size: var(--text-sm);
+		line-height: 1.5;
+		cursor: pointer;
+	}
+	.nl-consent input {
+		width: 1.15rem;
+		height: 1.15rem;
+		margin-top: 0.15rem;
+		accent-color: var(--color-primary);
+	}
+	.nl-consent input:focus-visible {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 2px;
+	}
+	.nl-form > button {
+		justify-self: start;
+	}
+	.nl-foot {
+		margin: 0;
+		font-size: var(--text-sm);
+		color: var(--color-text-muted);
+	}
+	.nl-error {
+		margin: 0;
+		padding: var(--space-3) var(--space-4);
+		border: 1px solid #c0392b;
+		border-radius: var(--radius-sm);
+		background: #fdf1ef;
+		color: #8e2a1f;
+		font-size: var(--text-sm);
+	}
+	.nl-done {
+		text-align: center;
+		padding-block: var(--space-8);
+	}
+	.done-check {
+		width: 64px;
+		height: 64px;
+		margin: 0 auto var(--space-4);
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		background: var(--color-bg-soft);
+		color: var(--color-primary-dark);
+	}
+	/* Honeypot — hidden from humans */
+	.hp {
+		display: none !important;
+	}
+</style>
