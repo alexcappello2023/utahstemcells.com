@@ -46,7 +46,7 @@ Because the evidence base is still developing, candidacy decisions are made care
 - Understand that this is not an FDA-approved cure and are looking for a cautious, physician-supervised option rather than a guaranteed fix.
 - Do not have contraindications uncovered during a medical history review and physical exam.
 
-Final eligibility is always determined by the treating physician after a full evaluation — not by marketing material or a phone call. A real case discussion, including both the encouraging and limited outcomes some patients have reported, is available in our [case study on IV stem cell therapy for neuropathy patients](/case-study-iv-stem-cell-therapy-for-neuropathy-patients/).
+Final eligibility is always determined by the treating physician after a full evaluation — not by marketing material or a phone call.
 
 ## What to expect from Utah Stem Cells
 

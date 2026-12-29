@@ -15,6 +15,6 @@ relatedConditions:
 
 **SANDY, UT**
 
-9035 S 700 E, SUITE 200
+9980 S 300 W, SUITE 150
 
 SANDY, UT 84070
