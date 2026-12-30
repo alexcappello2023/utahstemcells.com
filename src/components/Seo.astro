@@ -22,7 +22,12 @@ const {
 
 const canonical = new URL(canonicalPath ?? Astro.url.pathname, SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
-const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+// Search results cut titles at about 60 characters. Keep the brand when it fits;
+// otherwise drop it, because Google shows the site name on its own line.
+const MAX_TITLE = 60;
+const bareTitle = title.replace(/ \| Utah Stem Cells(?: & USC MedSpa)?$/, '');
+const brandedTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const fullTitle = brandedTitle.length <= MAX_TITLE ? brandedTitle : bareTitle;
 ---
 
 <title>{fullTitle}</title>

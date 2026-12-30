@@ -12,15 +12,15 @@ relatedConditions:
   - knee-osteoarthritis
 ---
 
-### What is Osteoarthritis?
+## What is Osteoarthritis?
 
 Osteoarthritis, the most common form of arthritis, can occur as a result of injury, infection, from being overweight, or for some it can be heredity. [Knee Osteoarthritis](/knee-osteoarthritis/) occurs when the cartilage in the joints breaks down causing chronic knee pain, stiffness, and abnormal joint functioning. The knee is the joint where the bones of the upper leg and lower leg meet. The largest joint in the body, the knee moves like a hinge, allowing you to sit, squat, walk or jump. When knee problems arise, they can interfere with almost all your daily activities and certainly compromise your participation in more advanced activities or sports.
 
-### Stem Cell Therapy for Knee Osteoarthritis
+## Stem Cell Therapy for Knee Osteoarthritis
 
 Traditionally, treatments have been centered around surgical and pharmaceutical interventions, which are favored by most physicians. Pharmaceuticals have the potential to allow for temporary pain relief and return to daily activities, but ultimately the cartilage will continue to deteriorate. Knee replacement surgery is often required when the knee joint has reached a point where the pain can no longer be controlled. Surgery should be used as a last resort as it is highly invasive and non-reversible should you achieve less than optimal results.
 
-### What About Prolotherapy?
+## What About Prolotherapy?
 
 A safer, non-surgical treatment is available at Utah Stem Cells for patients with knee [osteoarthritis](/osteoarthritis/) looking for relief. Utah Stem Cells specializes in an advanced form of prolotherapy, called stem cell prolotherapy.
 

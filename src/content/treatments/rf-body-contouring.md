@@ -1,6 +1,6 @@
 ---
 title: "Radiofrequency Body Contouring"
-metaTitle: "Radiofrequency Body Contouring in Utah — Skin Tightening, No Surgery | Utah Stem Cells"
+metaTitle: "RF Body Contouring in Utah — Skin Tightening, No Surgery"
 description: "Radiofrequency body contouring in Sandy, UT — minimally invasive, physician-performed skin tightening to refine the abdomen, arms, thighs, flanks and more. Book a consultation."
 category: body-contouring
 summary: "Minimally invasive treatments that use radiofrequency energy to tighten skin and refine targeted areas."

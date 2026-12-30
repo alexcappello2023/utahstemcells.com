@@ -1,6 +1,6 @@
 ---
 title: "Shoulder Pain"
-metaTitle: "Shoulder Pain Treatment in Utah — Non-Surgical Regenerative Relief | Utah Stem Cells"
+metaTitle: "Shoulder Pain Treatment in Utah — Non-Surgical Relief"
 description: "Physician-led, non-surgical regenerative options for shoulder pain in Sandy, UT. Help reduce pain and restore shoulder mobility from arthritis, rotator cuff and tendon issues — evaluation-first with Dr. Cimikoski."
 summary: "Non-surgical, regenerative options for shoulder pain and injury."
 image: ../../assets/conditions/shoulder-pain.webp

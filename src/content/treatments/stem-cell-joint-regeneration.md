@@ -1,7 +1,7 @@
 ---
 title: "Stem Cell Joint Regeneration"
 h1: "Stem Cell Joint Regeneration in Utah"
-metaTitle: "Stem Cell Joint Regeneration in Utah — Non-Surgical Joint Pain Relief | Utah Stem Cells"
+metaTitle: "Stem Cell Joint Regeneration in Utah — Non-Surgical"
 description: "Non-surgical stem cell joint regeneration in Sandy, UT for knees, shoulders, hips, neck and back. Physician-performed regenerative medicine to reduce pain and restore mobility — minimal downtime."
 category: regenerative
 summary: "A non-surgical treatment for major joints that uses regenerative components to reduce pain and restore mobility — no surgery, minimal downtime."

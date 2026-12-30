@@ -1,7 +1,7 @@
 ---
 title: "Hormone Pellet Therapy"
 h1: "Bioidentical Hormone Pellet Therapy in Utah"
-metaTitle: "Hormone Pellet Therapy in Utah (Men & Women) — Bioidentical HRT | Utah Stem Cells"
+metaTitle: "Hormone Pellet Therapy in Utah for Men & Women"
 description: "Physician-managed bioidentical hormone replacement therapy (HRT) in Sandy, UT for men and women — hormone pellets and testosterone optimization to help support energy, mood and wellness. Lab-guided."
 category: hormones
 summary: "Tiny hormone pellets placed under the skin that release steadily over months to help balance energy, mood and overall wellness."

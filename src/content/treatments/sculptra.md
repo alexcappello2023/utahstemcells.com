@@ -1,6 +1,6 @@
 ---
 title: "Sculptra (Collagen-Stimulating Injectable)"
-metaTitle: "Sculptra in Utah — Collagen-Stimulating Injectable for Gradual Volume | Utah Stem Cells"
+metaTitle: "Sculptra in Utah — Collagen-Stimulating Injectable"
 description: "Sculptra in Sandy, UT — a collagen-stimulating injectable that helps your skin rebuild its own collagen for gradual, natural-looking volume that can last, under physician oversight."
 category: aesthetics
 summary: "A treatment that encourages the skin to rebuild its own collagen for gradual, natural-looking volume restoration."

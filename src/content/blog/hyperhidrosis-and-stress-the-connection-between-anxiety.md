@@ -1,6 +1,7 @@
 ---
 title: "Hyperhidrosis And Stress: The Connection Between Anxiety And Excessive Sweating"
-description: "Sweat is a natural response to heat, physical activity, and stress, but for some individuals, it goes beyond the usual limits and becomes excessive. Hyperhidrosis, characterized by"
+metaTitle: "Hyperhidrosis and Stress: Anxiety and Excessive Sweating"
+description: "Sweat is a natural response to heat, physical activity and stress, but for some people it goes beyond the usual limits and becomes excessive."
 pubDate: 2023-05-08
 author: "Dr. William Cimikoski"
 hero: "/blog-images/hyperhidrosis-and-stress-the-connection-between-anxiety-hero.webp"

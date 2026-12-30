@@ -1,7 +1,7 @@
 ---
 title: "Microneedling"
 h1: "Microneedling in Utah"
-metaTitle: "Microneedling in Utah — Improve Skin Tone, Texture & Fine Lines | Utah Stem Cells & USC MedSpa"
+metaTitle: "Microneedling in Utah — Skin Tone, Texture & Fine Lines"
 description: "Physician-led microneedling in Sandy, UT — a fine-needle treatment that stimulates your skin's natural collagen renewal to smooth texture, refine tone and soften fine lines."
 category: aesthetics
 summary: "A treatment using fine needles to create micro-channels in the skin, stimulating natural renewal and improving texture."

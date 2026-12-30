@@ -1,5 +1,6 @@
 ---
 title: "Utah Stem Cells – Improve your Relationship with the O Shot and P Shot"
+metaTitle: "The O-Shot and P-Shot: Improve Your Relationship"
 description: "O shot is for sexual enhancement for women and helps them achieve orgasms & P shot is for Erectile Dysfunction for men, of which 50% of all men suffer from."
 pubDate: 2018-05-25
 author: "Dr. William Cimikoski"

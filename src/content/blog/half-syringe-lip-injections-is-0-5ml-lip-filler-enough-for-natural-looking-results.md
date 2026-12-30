@@ -1,6 +1,7 @@
 ---
 title: "Half Syringe Lip Injections: Is 0.5ml Lip Filler Enough for Natural-Looking Results?"
-description: "If you’re researching half syringe lip injections, you’re likely wondering whether 0.5ml of filler is enough to achieve the results you want. This comprehensive guide draws on clin"
+metaTitle: "Half Syringe Lip Injections: Is 0.5ml of Filler Enough?"
+description: "Researching half syringe lip injections? Learn whether 0.5ml of filler is enough to achieve the results you want."
 pubDate: 2026-04-23
 updated: 2026-10-23
 author: "Dr. William Cimikoski"

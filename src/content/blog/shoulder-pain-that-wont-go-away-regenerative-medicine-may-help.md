@@ -1,6 +1,6 @@
 ---
 title: "Shoulder Pain That Won't Go Away? Regenerative Medicine May Help"
-metaTitle: "Shoulder Pain Treatment in Utah — Regenerative Medicine Options | Utah Stem Cells"
+metaTitle: "Shoulder Pain in Utah — Regenerative Medicine Options"
 description: "Chronic shoulder pain that won't go away? Explore physician-led regenerative medicine in Sandy, UT — PRP and stem cell options that may help support natural repair."
 pubDate: 2026-07-17
 author: "Dr. William Cimikoski"
