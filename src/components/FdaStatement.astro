@@ -1,0 +1,32 @@
+---
+// DRAFT. Do not use on any page until the practice's counsel approves the
+// wording and the placement in writing.
+//
+// Source: FDA, "Consumer Alert on Regenerative Medicine Products Including Stem
+// Cells and Exosomes" (content current as of April 9, 2024):
+// https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes
+const source =
+	'https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes';
+---
+
+<aside class="fda-statement" aria-label="FDA status">
+	<p>
+		<strong>FDA status:</strong> The FDA has not approved umbilical cord or amniotic
+		products, or any other regenerative medicine product of this kind, to treat
+		orthopedic, neurological, heart or lung conditions, or autism, chronic pain or
+		fatigue. A physician decides whether any treatment is suitable for you.
+		<a href={source} target="_blank" rel="noopener noreferrer">Read the FDA consumer alert</a>.
+	</p>
+</aside>
+
+<style>
+	.fda-statement {
+		background: var(--color-bg-soft);
+		border-left: 4px solid var(--color-primary);
+		padding: var(--space-4) var(--space-6);
+		margin-block: var(--space-8);
+	}
+	.fda-statement p {
+		margin: 0;
+	}
+</style>
