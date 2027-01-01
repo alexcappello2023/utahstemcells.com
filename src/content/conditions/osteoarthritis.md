@@ -1,6 +1,6 @@
 ---
 title: "Osteoarthritis"
-metaTitle: "Osteoarthritis Treatment in Utah — Non-Surgical Joint Pain Relief | Utah Stem Cells"
+metaTitle: "Osteoarthritis Treatment in Utah — Non-Surgical Relief"
 description: "Physician-led, non-surgical regenerative options for osteoarthritis in Sandy, UT. Reduce joint pain and improve mobility in knees, hips, shoulders and more — evaluation-first with Dr. Cimikoski."
 summary: "Regenerative, non-surgical options for osteoarthritis pain across major joints."
 image: ../../assets/conditions/osteoarthritis.webp

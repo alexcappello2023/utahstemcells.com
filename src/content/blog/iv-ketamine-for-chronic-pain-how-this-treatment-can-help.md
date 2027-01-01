@@ -1,6 +1,7 @@
 ---
 title: "IV Ketamine for Chronic Pain: How This Treatment Can Help Manage Pain and Improve Quality of Life"
-description: "IV Ketamine is often used to treat patients with chronic pain. Still, no studies have determined the long-term impact of ketamine infusions. However, the therapy is a new approach"
+metaTitle: "IV Ketamine for Chronic Pain: How It Can Help"
+description: "IV ketamine is often used to treat patients with chronic pain. Still, no studies have determined the long-term impact of ketamine infusions."
 pubDate: 2023-04-21
 updated: 2026-10-20
 author: "Dr. William Cimikoski"

@@ -1,5 +1,6 @@
 ---
 title: "Stem Cell Therapy treats ailments in the body due to aging and other common problems"
+metaTitle: "Stem Cell Therapy, Aging and Other Common Problems"
 description: "Dr. Cimikoski says Stem Cell Therapy can be used to treats different ailments in the body due to aging and other common problems."
 pubDate: 2018-01-23
 author: "Dr. William Cimikoski"

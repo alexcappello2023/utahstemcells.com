@@ -1,5 +1,6 @@
 ---
 title: "Regenerative Medicine: Using Stem Cells and Bioidentical Hormones to Heal with William Cimikoski, MD"
+metaTitle: "Stem Cells and Bioidentical Hormones: William Cimikoski, MD"
 description: "Using Stem Cells And BH to Heal - Dr.Cimikoski started doing stem cell treatments with his patients some 10 years.Contact us for more information"
 pubDate: 2019-12-10
 updated: 2026-10-20

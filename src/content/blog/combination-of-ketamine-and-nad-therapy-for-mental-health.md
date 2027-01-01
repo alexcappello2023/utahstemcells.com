@@ -1,6 +1,7 @@
 ---
 title: "The Powerful Combination of Ketamine and NAD Therapy for Mental Health"
-description: "Mental health is a complex and often challenging aspect of our overall well-being. For individuals struggling with conditions like depression, anxiety, or PTSD, finding effective t"
+metaTitle: "Combining Ketamine and NAD Therapy for Mental Health"
+description: "Finding an effective treatment for depression, anxiety or PTSD can be challenging. Learn about combining ketamine and NAD therapy."
 pubDate: 2023-11-02
 author: "Dr. William Cimikoski"
 hero: "/blog-images/combination-of-ketamine-and-nad-therapy-for-mental-health-hero.webp"

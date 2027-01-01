@@ -53,4 +53,4 @@ Top off your holiday look with Skinceuticals or Neocutis. These lines hide imper
 
 *Sign up to be invited to our VIP Events at Westgate Resort and Spa in Park City, UT.*
 
-Or contact us to find out more information [UtahStemCells.com](https://sarahcimikoski.wpengine.com/contact/)
+Or contact us to find out more information [UtahStemCells.com](/contact/)

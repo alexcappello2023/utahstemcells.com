@@ -26,6 +26,17 @@
   </FilesMatch>
 </IfModule>
 
+# Browser security settings
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Report-only: the browser logs problems in its console but blocks nothing.
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://featurable.com; style-src 'self' 'unsafe-inline' https://featurable.com https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://featurable.com; img-src 'self' data: https:; connect-src 'self' https://api.web3forms.com https://hook.eu1.make.com https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://google.com https://featurable.com https://*.featurable.com; frame-src https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com https://td.doubleclick.net https://www.googletagmanager.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+</IfModule>
+
 # Area cliente /progress/ — fuori dagli indici dei motori di ricerca
 <IfModule mod_headers.c>
   <If "%{REQUEST_URI} =~ m#^/progress/#">

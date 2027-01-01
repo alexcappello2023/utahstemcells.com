@@ -14,7 +14,7 @@ relatedConditions:
   - hair-loss
 ---
 
-### How we use stems cells to fix what ails and ages you.
+## How we use stems cells to fix what ails and ages you.
 
 When you hear the words, “[stem cell therapy](/stem-cell-joint-regeneration/)” often what comes to mind is a bone marrow transplant, cutting-edge science, or possibly even controversy. But at Utah Stem Cells, stem cell therapy is about one thing — enhancing your quality of life.
 

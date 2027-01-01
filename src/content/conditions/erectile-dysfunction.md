@@ -1,6 +1,6 @@
 ---
 title: "Erectile Dysfunction"
-metaTitle: "Erectile Dysfunction Treatment in Utah — Discreet & Physician-Led | Utah Stem Cells"
+metaTitle: "Erectile Dysfunction Treatment in Utah — Physician-Led"
 description: "Discreet, physician-led erectile dysfunction options in Sandy, UT, including regenerative approaches such as the P-Shot. Individualized evaluation; results vary."
 summary: "Discreet, physician-led options that may help support male sexual wellness and function."
 image: ../../assets/conditions/erectile-dysfunction.webp

@@ -1,6 +1,6 @@
 ---
 title: "Sacroiliac Joint Dysfunction"
-metaTitle: "Sacroiliac (SI) Joint Dysfunction Treatment in Utah — Non-Surgical Relief | Utah Stem Cells"
+metaTitle: "Sacroiliac (SI) Joint Treatment in Utah — Non-Surgical"
 description: "Physician-led, non-surgical regenerative options for sacroiliac (SI) joint dysfunction in Sandy, UT. Help reduce SI joint and lower-back pain — evaluation-first with Dr. Cimikoski."
 summary: "Non-surgical, regenerative options for sacroiliac (SI) joint pain."
 image: ../../assets/conditions/sacroiliac-joint-dysfunction.webp

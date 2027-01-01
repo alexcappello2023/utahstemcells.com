@@ -4,7 +4,7 @@ title: "Privacy Policy"
 description: "Privacy Policy for Utah Stem Cells — how we collect, use and protect your information."
 ---
 
-##### Data
+## Data
 
 We collect personal and activity data, which may be linked.
 
@@ -16,19 +16,19 @@ Our systems may associate this personal information with your activities in the 
 
 We do not knowingly contact or collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us so we can promptly obtain parental consent or remove the information.
 
-##### Location
+## Location
 
 We may collect and share anonymous location data.To customize our service for you, we and our partners may collect, use, and share preciselocation data, including the real-time geographic location of your computer or device. This location data is collected anonymously in a form that does not personally identify you and isused only to provide and improve our service. We may obtain your consent on your first use of the service.
 
-##### Access
+## Access
 
 You can request to see or delete your personal data. You can sign into your account to see or delete any personally identifiable information we have stored, such as your name, address, email or phone number. You can also contact us by email to request to see or delete this information.
 
-##### Deletion
+## Deletion
 
 We may keep data indefinitely.
 
-##### Sharing
+## Sharing
 
 We may share personal data with companies we trust.
 
@@ -38,19 +38,19 @@ California residents are legally entitled (at no charge and no more than once an
 
 No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.
 
-##### Ad Tracking
+## Ad Tracking
 
 Ad companies collect anonymous data. You can opt out.
 
 Ad companies may use and collect anonymous data about your interests to customize content and advertising here and in other sites and applications. Interest and location data may be linked to your device, but is not linked to your identity.
 
-##### Contact
+## Contact
 
 You can ask privacy questions.
 
 If you have any questions or concerns about our privacy policies, please contact us: info@utahstemcells.com.
 
-##### Vendors
+## Vendors
 
 Service providers access data on our behalf.
 
@@ -66,12 +66,12 @@ Analytics providers access data on our behalf.
 
 Analytics companies may access anonymous data (such as your IP address or device ID) to help us understand how our services are used. They use this data solely on our behalf. They do not share it except in aggregate form; no data is shared as to any individual user. Click to see company privacy policies that govern their use of data.
 
-##### Special
+## Special
 
 Special situations may require disclosure of your data.
 
 To operate the service, we also may make identifiable and anonymous information available to third parties in these limited circumstances: (1) with your express consent, (2) when we have a good faith belief it is required by law, (3) when we have a good faith belief it is necessary to protect our rights or property, or (4) to any successor or purchaser in a merger, acquisition, liquidation, dissolution or sale of assets. Your consent will not be required for disclosure in these cases, but we will attempt to notify you, to the extent permitted by law to do so.
 
-##### More
+## More
 
 Our privacy policy may change from time to time.

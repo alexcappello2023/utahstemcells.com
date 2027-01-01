@@ -1,5 +1,6 @@
 ---
 title: "The 5 Most Important Things To Look For In A Stem Cell Doctor"
+metaTitle: "5 Things to Look For in a Stem Cell Doctor"
 description: "Five things to check before choosing a stem cell clinic: who performs the procedure, training you can verify, honesty about FDA status, transparency about the cells, and a real evaluation first."
 pubDate: 2019-10-11
 updated: 2026-10-20

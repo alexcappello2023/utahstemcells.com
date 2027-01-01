@@ -1,6 +1,6 @@
 ---
 title: "Stem Cells for Knee Pain: Can You Avoid Knee Replacement?"
-metaTitle: "Stem Cells for Knee Pain in Utah — A Knee Replacement Alternative? | Utah Stem Cells"
+metaTitle: "Stem Cells for Knee Pain: A Knee Replacement Alternative?"
 description: "Exploring stem cells for knee pain in Sandy, UT — how physician-led regenerative treatment may help some patients ease pain and delay or avoid knee replacement."
 pubDate: 2026-07-15
 author: "Dr. William Cimikoski"
