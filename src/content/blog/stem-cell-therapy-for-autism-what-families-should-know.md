@@ -30,7 +30,7 @@ Smaller studies and reviews have reported safety and some encouraging signals, b
 
 Stem cell therapy is **not FDA-approved for autism**, and no major health authority endorses it as a standard treatment for the condition. In recent years, the FDA has sent warning letters to clinics that marketed stem cell or exosome products with claims that they could improve "cognitive ability, behaviors, and sociability" in autistic children — language the agency considered unsupported and potentially misleading. For a fuller picture of what FDA approval does and does not mean for regenerative medicine generally, see our explainer on [whether stem cell therapy is FDA-approved](/is-stem-cell-therapy-fda-approved-what-patients-should-know/).
 
-This regulatory attention exists because the autism community has, unfortunately, been a target for overstated claims. Some families travel outside the US seeking treatments that are marketed more aggressively than the evidence supports; our comparison of [stem cell therapy in Mexico versus the US and what to know about regulation](/stem-cell-therapy-in-mexico-vs-the-us-what-to-know-about-regulation/) explains some of the oversight differences worth understanding before traveling for care. Wherever you consider treatment, the same principle applies: be wary of any provider who promises improvement, uses parent testimonials as proof, or discourages you from continuing your child's existing therapies.
+This regulatory attention exists because the autism community has, unfortunately, been a target for overstated claims. Some families travel outside the US seeking treatments that are marketed more aggressively than the evidence supports. Wherever you consider treatment, the same principle applies: be wary of any provider who promises improvement, uses parent testimonials as proof, or discourages you from continuing your child's existing therapies.
 
 ## How to evaluate any clinic offering this therapy
 
@@ -50,7 +50,7 @@ Given the current evidence, stem cell therapy is not something any honest clinic
 
 At Utah Stem Cells, every evaluation for a child or family exploring regenerative options for [autism](/autism/) is led personally by our Medical Director, Dr. William Cimikoski — not delegated to a technician or sales representative. The conversation starts with your child's history and your family's goals, not with a sales pitch. We will tell you plainly if a regenerative option is not appropriate, and we will never imply that improvement is expected or typical, because that would not be an honest representation of the evidence.
 
-If your family does move forward with an evaluation, IV stem cell therapy uses mesenchymal stem cells derived from donated umbilical cord or amniotic tissue, administered in-office under physician supervision, as a systemic infusion rather than a localized injection. First treatments are $6,000, and any subsequent treatment is $2,200 — but whether treatment is appropriate at all is decided by the physician, not by a price list. Our article on [how much stem cell therapy costs](/how-much-does-stem-cell-therapy-cost-a-straight-answer/) and our overview of [insurance and Medicare coverage for stem cell therapy](/does-insurance-or-medicare-cover-stem-cell-therapy/) can help you plan, though cost should never be the reason to pursue or skip an evaluation.
+If your family does move forward with an evaluation, IV stem cell therapy uses mesenchymal stem cells derived from donated umbilical cord or amniotic tissue, administered in-office under physician supervision, as a systemic infusion rather than a localized injection. First treatments are $6,000, and any subsequent treatment is $2,200 — but whether treatment is appropriate at all is decided by the physician, not by a price list. The pricing section of our [IV stem cell therapy page](/iv-stem-cell-therapy/) can help you plan, though cost should never be the reason to pursue or skip an evaluation.
 
 ## Frequently asked questions
 
@@ -72,7 +72,7 @@ That is an individual medical decision made only after a physician evaluates you
 
 ### How much does it cost, and does insurance cover it?
 
-The first treatment is $6,000, with $2,200 for each treatment after that. Insurance and Medicare generally do not cover stem cell therapy for autism, since it is not an FDA-approved treatment. See our full [cost](/how-much-does-stem-cell-therapy-cost-a-straight-answer/) and [insurance coverage](/does-insurance-or-medicare-cover-stem-cell-therapy/) articles for details.
+The first treatment is $6,000, with $2,200 for each treatment after that. Insurance and Medicare generally do not cover stem cell therapy for autism, since it is not an FDA-approved treatment. See the pricing section of our [IV stem cell therapy page](/iv-stem-cell-therapy/) for details.
 
 ### What should we ask before choosing any clinic?
 

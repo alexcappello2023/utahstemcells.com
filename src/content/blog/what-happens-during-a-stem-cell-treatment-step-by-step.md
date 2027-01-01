@@ -26,7 +26,7 @@ Every treatment plan starts with a conversation, not an injection. During the fi
 
 ## Step 2: Health Screening and Candidacy Review
 
-If the consultation suggests you may be a reasonable candidate, the next step is a closer look at your overall health: current medications, prior surgeries, autoimmune conditions, and anything that could affect safety or outcomes. The physician, not a sales coordinator, makes the final call on whether to proceed, and with which approach. Some patients are better suited to a localized [joint injection](/stem-cell-joint-regeneration/), others to a systemic [IV infusion](/iv-stem-cell-therapy/), and some may be advised that neither is the right next step yet. This stage also includes a conversation about cost; our [straight answer on stem cell therapy pricing](/how-much-does-stem-cell-therapy-cost-a-straight-answer/) breaks down what a first treatment and follow-up treatments typically involve.
+If the consultation suggests you may be a reasonable candidate, the next step is a closer look at your overall health: current medications, prior surgeries, autoimmune conditions, and anything that could affect safety or outcomes. The physician, not a sales coordinator, makes the final call on whether to proceed, and with which approach. Some patients are better suited to a localized [joint injection](/stem-cell-joint-regeneration/), others to a systemic [IV infusion](/iv-stem-cell-therapy/), and some may be advised that neither is the right next step yet. This stage also includes a conversation about cost; our [stem cell joint regeneration page](/stem-cell-joint-regeneration/) lists the price of a first treatment and of follow-up treatments.
 
 ## Step 3: Preparing for Treatment Day
 
