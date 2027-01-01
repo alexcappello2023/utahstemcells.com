@@ -1,0 +1,35 @@
+---
+// DRAFT. Do not use on any page until the practice's counsel approves the
+// wording, the placement and the size in writing.
+//
+// The text is the notice in Utah Code 58-1-512(2)(a), as effective May 6, 2026:
+// https://le.utah.gov/xcode/Title58/Chapter1/C58-1-S512_2026050620260506.pdf
+// Do not edit, shorten or translate it here.
+//
+// Counsel sets the size. Without `size` the notice uses the surrounding text size.
+interface Props {
+	size?: string; // any CSS font size, for example "3rem" or "var(--text-3xl)"
+}
+const { size } = Astro.props;
+---
+
+<aside class="legal-notice" aria-label="Notice required by Utah law" style={size ? `font-size: ${size}` : undefined}>
+	<p>
+		THIS NOTICE MUST BE PROVIDED TO YOU UNDER UTAH LAW. This health care practitioner performs one or more stem cell therapies that have not yet been approved by the United States Food and Drug Administration. You are encouraged to consult with your primary care provider before undergoing a stem cell therapy.
+	</p>
+</aside>
+
+<style>
+	.legal-notice {
+		border: 2px solid currentColor;
+		border-radius: var(--radius-sm);
+		padding: var(--space-6);
+		margin-block: var(--space-8);
+	}
+	.legal-notice p {
+		margin: 0;
+		max-width: none;
+		font-size: inherit;
+		line-height: 1.35;
+	}
+</style>
